@@ -46,7 +46,7 @@ export default function AboutPage() {
             </p>
           </div>
           <div className="relative min-h-[260px] overflow-hidden bg-slate-100 sm:min-h-[340px] lg:min-h-[365px]">
-            <img src="/ac.png" alt="Air conditioning service" className="absolute inset-0 h-full w-full object-cover object-center" />
+            <img src="/ac.webp" alt="Air conditioning service" className="absolute inset-0 h-full w-full object-cover object-center" />
             <div className="absolute bottom-5 right-0 rounded-l-md bg-white px-5 py-3 shadow-lg">
               <span className="block text-lg font-extrabold text-sky-700">Daikin</span>
               <strong className="text-sm text-slate-700">Daikin AC Service</strong>
@@ -68,7 +68,7 @@ export default function AboutPage() {
 
       <section className="mx-auto grid max-w-[1320px] grid-cols-1 px-0 sm:px-5 lg:grid-cols-2">
         <div className="relative min-h-[280px] overflow-hidden bg-slate-100 sm:min-h-[365px]">
-          <img src="/ac-repair.jpg" alt="Air conditioning repair and maintenance" className="absolute inset-0 h-full w-full object-cover" />
+          <img src="/ac-repair.webp" alt="Air conditioning repair and maintenance" className="absolute inset-0 h-full w-full object-cover" />
         </div>
         <div className="flex flex-col justify-center gap-8 bg-sky-50 px-6 py-10 sm:px-9 lg:px-10">
           <article className="flex items-start gap-4">

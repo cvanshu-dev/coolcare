@@ -1,10 +1,10 @@
 import { AirVent, Wrench, Sparkles, CalendarCheck } from "lucide-react";
 
 const services = [
-  { title: "AC Installation", image: "/ac-i.png", icon: AirVent },
-  { title: "AC Repair", image: "/ac-repair.jpg", icon: Wrench },
-  { title: "AC Cleaning", image: "/ac-clean.png", icon: Sparkles },
-  { title: "AMC Plans", image: "/ac.png", icon: CalendarCheck },
+  { title: "AC Installation", image: "/ac-i.webp", icon: AirVent },
+  { title: "AC Repair", image: "/ac-repair.webp", icon: Wrench },
+  { title: "AC Cleaning", image: "/ac-clean.webp", icon: Sparkles },
+  { title: "AMC Plans", image: "/ac.webp", icon: CalendarCheck },
 ];
 
 export default function PopularServices() {

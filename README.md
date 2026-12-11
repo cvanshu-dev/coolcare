@@ -34,9 +34,9 @@ See `.env.example`.
 
 - `NEXT_PUBLIC_SITE_URL`: canonical website origin.
 - `NEXT_PUBLIC_INDEXING_ENABLED`: keep false on preview/staging. Enable only after the permanent domain is connected and verified.
-- `NEXT_PUBLIC_GA_MEASUREMENT_ID`: reserved for GA4 setup after an analytics property is created and privacy/consent handling is agreed.
+- `NEXT_PUBLIC_GA_MEASUREMENT_ID`: optional GA4 measurement ID. Analytics loads only after visitor consent.
 
-Never commit `.env.local`, database credentials, API keys or other secrets.
+Never commit `.env.local`, API keys or other secrets.
 
 ## Main routes
 
@@ -53,29 +53,23 @@ Never commit `.env.local`, database credentials, API keys or other secrets.
 - `/privacy-policy` — Privacy information
 - `/terms` — Website terms
 
-## Lead handling status
+## Enquiry handling
 
-The current contact form prepares an enquiry and opens WhatsApp. The visitor must press Send. The website does not currently store enquiries in a database or provide an admin dashboard.
+The contact form opens WhatsApp with the visitor's details pre-filled. The visitor must review the message and press Send in WhatsApp. The website does not claim to store or automatically deliver enquiries.
 
-A production lead-management system still requires:
-1. A selected PostgreSQL provider and database.
-2. Server-side lead API and validation.
-3. Admin authentication and protected lead dashboard.
-4. Notification provider and verified sender configuration.
-5. Database migrations, backups and retention rules.
+## SEO and launch checklist
 
-Do not claim that leads are stored until those components are deployed and tested.
+The temporary Vercel domain is intentionally non-indexable. Before public launch:
 
-## SEO and deployment
-
-The temporary Vercel domain is intentionally non-indexable. Before launch:
 1. Purchase and connect the permanent domain.
-2. Set `NEXT_PUBLIC_SITE_URL` to that domain.
-3. Verify canonical URLs, robots.txt and sitemap.xml.
-4. Set `NEXT_PUBLIC_INDEXING_ENABLED=true`.
-5. Verify the domain in Google Search Console and submit the sitemap.
-6. Create and verify the Google Business Profile using accurate business details.
+2. Set `NEXT_PUBLIC_SITE_URL` to the permanent HTTPS domain.
+3. Verify canonical URLs, `robots.txt` and `sitemap.xml`.
+4. Set `NEXT_PUBLIC_INDEXING_ENABLED=true` only after the permanent domain is live.
+5. Verify the domain in Google Search Console and submit `/sitemap.xml`.
+6. Create and verify the Google Business Profile using accurate business details and the correct service-area or storefront configuration.
+7. Add a GA4 measurement ID only after creating the analytics property and reviewing the privacy notice.
+8. Confirm the business phone number, service coverage, working hours and service availability before advertising.
 
 ## Business accuracy
 
-CoolCare is an independent AC service business. Do not describe it as an authorised Daikin service centre or imply manufacturer affiliation. Confirm service availability, charges, warranty terms, business hours, phone number and public address before publishing or advertising them.
+CoolCare is an independent AC service business. Do not describe it as an authorised Daikin service centre or imply manufacturer affiliation. Confirm service availability, charges, warranty terms, business hours, phone number and any customer-facing address before publishing or advertising them.

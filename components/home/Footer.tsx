@@ -63,7 +63,7 @@ export default function Footer() {
             </span>
 
             <span className="brand-words">
-              <strong>CoolCare</strong>
+              <strong>Daikin</strong>
               <small>AC SERVICE</small>
             </span>
           </Link>
@@ -109,9 +109,9 @@ export default function Footer() {
             Gujarat 380015
           </p>
 
-          <a href="mailto:support@coolcareacservice.in">
+          <a href="mailto:support@Daikinacservice.in">
             <Mail size={14} />
-            support@coolcareacservice.in
+            support@Daikinacservice.in
           </a>
 
           {/* SOCIAL LINKS */}
@@ -135,7 +135,7 @@ export default function Footer() {
       <div className="footer-bottom">
         <div className="container">
           <span>
-            © 2026 CoolCare AC Service. All Rights Reserved.
+            © 2026 Daikin AC Service. All Rights Reserved.
           </span>
 
           <span>Designed for comfort.</span>

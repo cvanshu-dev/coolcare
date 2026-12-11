@@ -31,7 +31,7 @@ export default function HeroSection() {
         </h1>
 
         <h2 className="mb-3 text-[18px] font-bold text-[#07558d]">
-          Professional AC Service in Ahmedabad
+          Daikin AC Service in Ahmedabad
         </h2>
 
         <p className="m-0 max-w-[490px] text-[14px] leading-[1.7] text-[#526274]">

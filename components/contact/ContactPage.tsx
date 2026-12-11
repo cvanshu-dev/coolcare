@@ -104,10 +104,10 @@ export default function ContactPage() {
                 </h3>
 
                 <a
-                  href="mailto:support@coolcareacservice.in"
+                  href="mailto:support@Daikinacservice.in"
                   className="mt-1 block break-all text-sm text-slate-600 hover:text-sky-700"
                 >
-                  support@coolcareacservice.in
+                  support@Daikinacservice.in
                 </a>
 
                 <p className="mt-1 text-xs text-slate-500">
@@ -243,7 +243,7 @@ export default function ContactPage() {
 
             <div className="h-[340px] overflow-hidden rounded-md border border-slate-200 bg-slate-100 shadow-sm sm:h-[380px] lg:h-[390px]">
               <iframe
-                title="CoolCare AC Service Location"
+                title="Daikin AC Service Location"
                 src="https://www.google.com/maps?q=Divya+Prakash+Complex+6A,+Prahlad+Nagar,+Ahmedabad,+Gujarat+380015&output=embed"
                 width="100%"
                 height="100%"

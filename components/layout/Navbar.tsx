@@ -33,7 +33,7 @@ export default function Navbar() {
         <Link
           href="/"
           className="flex shrink-0 items-center gap-2"
-          aria-label="CoolCare AC Service Home"
+          aria-label="Daikin AC Service Home"
         >
           <div className="flex h-10 w-10 items-center justify-center rounded-full bg-sky-50 text-[#0876b9] sm:h-12 sm:w-12">
             <Wind size={32} strokeWidth={2.2} />
@@ -41,7 +41,7 @@ export default function Navbar() {
 
           <div className="flex flex-col leading-none">
             <span className="text-[19px] font-extrabold tracking-tight text-[#0876b9] sm:text-[23px]">
-              CoolCare
+              Daikin
             </span>
             <span className="mt-1 text-[9px] font-extrabold tracking-[2px] text-[#092c59] sm:text-[11px]">
               AC SERVICE

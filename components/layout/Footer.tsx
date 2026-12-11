@@ -16,7 +16,7 @@ export default function Footer() {
         <div className="footer-brand-col">
           <Link href="/" className="brand footer-brand">
             <span className="brand-mark"><Wind size={38} /></span>
-            <span className="brand-words"><strong>CoolCare</strong><small>AC SERVICE</small></span>
+            <span className="brand-words"><strong>Daikin</strong><small>AC SERVICE</small></span>
           </Link>
           <p>Cool Solutions for a Better Tomorrow.</p>
         </div>
@@ -34,7 +34,7 @@ export default function Footer() {
           <p><MapPin size={14} />  New SG Road, Gota
              
                   Ahmedabad, 382481</p>
-          <a href="mailto:support@coolcareacservice.in"><Mail size={14} /> support@coolcareacservice.in</a>
+          <a href="mailto:support@Daikinacservice.in"><Mail size={14} /> support@Daikinacservice.in</a>
        <div className="footer-socials">
   <a href="#" aria-label="Facebook">Facebook</a>
   <a href="#" aria-label="Instagram">Instagram</a>
@@ -43,7 +43,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="footer-bottom">
-        <div className="container"><span>© 2026 CoolCare AC Service. All Rights Reserved.</span><span>Designed for comfort.</span></div>
+        <div className="container"><span>© 2026 Daikin AC Service. All Rights Reserved.</span><span>Designed for comfort.</span></div>
       </div>
     </footer>
   );

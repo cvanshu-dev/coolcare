@@ -1,36 +1,76 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# CoolCare — AC Service Website
 
-## Getting Started
+Next.js website for CoolCare, an independent AC service business serving Ahmedabad, Gujarat.
 
-First, run the development server:
+## Stack
+
+- Next.js 16.4.6 App Router
+- React 19
+- TypeScript
+- Tailwind CSS 4
+- Vercel deployment
+
+## Local development
 
 ```bash
+npm install
+cp .env.example .env.local
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Quality checks
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run typecheck
+npm run lint
+npm run build
+```
 
-## Learn More
+## Environment variables
 
-To learn more about Next.js, take a look at the following resources:
+See `.env.example`.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- `NEXT_PUBLIC_SITE_URL`: canonical website origin.
+- `NEXT_PUBLIC_INDEXING_ENABLED`: keep false on preview/staging. Enable only after the permanent domain is connected and verified.
+- `NEXT_PUBLIC_GA_MEASUREMENT_ID`: optional GA4 measurement ID. Analytics loads only after visitor consent.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Never commit `.env.local`, API keys or other secrets.
 
-## Deploy on Vercel
+## Main routes
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- `/` — Homepage
+- `/about` — About CoolCare
+- `/services` — Service overview
+- `/services/ac-repair` — AC repair
+- `/services/ac-installation` — AC installation
+- `/services/ac-cleaning` — AC cleaning
+- `/services/ac-maintenance` — AC maintenance
+- `/why-choose-us` — Service approach
+- `/faqs` — Frequently asked questions
+- `/contact` — Phone, WhatsApp and enquiry form
+- `/privacy-policy` — Privacy information
+- `/terms` — Website terms
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Enquiry handling
+
+The contact form opens WhatsApp with the visitor's details pre-filled. The visitor must review the message and press Send in WhatsApp. The website does not claim to store or automatically deliver enquiries.
+
+## SEO and launch checklist
+
+The temporary Vercel domain is intentionally non-indexable. Before public launch:
+
+1. Purchase and connect the permanent domain.
+2. Set `NEXT_PUBLIC_SITE_URL` to the permanent HTTPS domain.
+3. Verify canonical URLs, `robots.txt`, `sitemap.xml` and `/llms.txt`.
+4. Confirm the production robots rules allow the search and AI retrieval crawlers you intend to reach the public pages.
+5. Set `NEXT_PUBLIC_INDEXING_ENABLED=true` only after the permanent domain is live.
+6. Verify the domain in Google Search Console and submit `/sitemap.xml`.
+7. Create and verify the Google Business Profile using accurate business details and the correct service-area or storefront configuration.
+8. Add a GA4 measurement ID only after creating the analytics property and reviewing the privacy notice.
+9. Confirm the business phone number, service coverage, working hours and service availability before advertising.
+
+## Business accuracy
+
+CoolCare is an independent AC service business. Do not describe it as an authorised Daikin service centre or imply manufacturer affiliation. Confirm service availability, charges, warranty terms, business hours, phone number and any customer-facing address before publishing or advertising them.

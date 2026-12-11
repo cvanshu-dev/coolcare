@@ -1,4 +1,3 @@
-
 import {
   Users,
   Award,
@@ -13,11 +12,11 @@ import {
 } from "lucide-react";
 
 const values = [
-  { icon: Users, title: "Customer", subtitle: "Satisfaction" },
-  { icon: Award, title: "Skilled", subtitle: "Technicians" },
-  { icon: ShieldCheck, title: "Quality", subtitle: "Workmanship" },
-  { icon: Clock3, title: "On-Time", subtitle: "Service" },
-  { icon: BadgeCheck, title: "Transparent", subtitle: "Pricing" },
+  { icon: Users, title: "Customer", subtitle: "Focus" },
+  { icon: Award, title: "Service", subtitle: "Options" },
+  { icon: ShieldCheck, title: "Clear", subtitle: "Communication" },
+  { icon: Clock3, title: "Booking", subtitle: "Confirmation" },
+  { icon: BadgeCheck, title: "Upfront", subtitle: "Discussion" },
 ];
 
 const brands = [
@@ -36,184 +35,83 @@ const brands = [
 export default function AboutPage() {
   return (
     <div className="overflow-hidden bg-white text-slate-800">
-
-      {/* HERO SECTION */}
       <section className="bg-gradient-to-r from-white via-white to-sky-50">
         <div className="mx-auto grid max-w-[1440px] grid-cols-1 lg:min-h-[365px] lg:grid-cols-[1.15fr_0.85fr]">
-
           <div className="flex flex-col justify-center px-6 py-12 sm:px-10 lg:py-14 lg:pl-[max(40px,calc((100vw-1240px)/2))] lg:pr-10">
-            <span className="mb-3 hidden text-xs font-bold uppercase tracking-[2px] text-sky-700">
-              About Daikin
-            </span>
-
-            <h1 className="mb-3 text-3xl font-extrabold leading-tight tracking-tight text-[#092c59] sm:text-4xl">
-              About Daikin AC Service
-            </h1>
-
-            <h2 className="mb-5 text-lg font-bold leading-snug text-[#0879ba] sm:text-xl">
-              Your Trusted AC Service Partner in Ahmedabad
-            </h2>
-
+            <span className="mb-3 hidden text-xs font-bold uppercase tracking-[2px] text-sky-700">About CoolCare</span>
+            <h1 className="mb-3 text-3xl font-extrabold leading-tight tracking-tight text-[#092c59] sm:text-4xl">About CoolCare</h1>
+            <h2 className="mb-5 text-lg font-bold leading-snug text-[#0879ba] sm:text-xl">Your AC Service Enquiry Partner in Ahmedabad</h2>
             <p className="max-w-[590px] text-sm leading-7 text-slate-600 sm:text-[15px]">
-              At Daikin AC Service, we are passionate about keeping your
-              spaces cool, comfortable and healthy. We specialize in{" "}
-              <strong className="text-slate-800">Daikin AC service</strong>{" "}
-              and also provide expert service and repair for all major AC
-              brands. With a team of skilled technicians and a customer-first
-              approach, we ensure high-quality service, transparent pricing
-              and complete satisfaction.
+              CoolCare provides independent air conditioning repair, installation, cleaning and maintenance enquiries across Ahmedabad. Contact us with your AC brand, model, issue and location to discuss the appropriate service.
             </p>
           </div>
-
           <div className="relative min-h-[260px] overflow-hidden bg-slate-100 sm:min-h-[340px] lg:min-h-[365px]">
-            <img
-              src="/ac.png"
-              alt="Professional technician at work"
-              className="absolute inset-0 h-full w-full object-cover object-center"
-            />
-
+            <img src="/ac.png" alt="Air conditioning service" className="absolute inset-0 h-full w-full object-cover object-center" />
             <div className="absolute bottom-5 right-0 rounded-l-md bg-white px-5 py-3 shadow-lg">
-              <span className="block text-lg font-extrabold text-sky-700">
-                Expert Care
-              </span>
-              <strong className="text-sm text-slate-700">
-                for a Cooler Tomorrow
-              </strong>
+              <span className="block text-lg font-extrabold text-sky-700">CoolCare</span>
+              <strong className="text-sm text-slate-700">Independent AC Service</strong>
             </div>
           </div>
         </div>
       </section>
 
-      {/* TRUST INDICATORS */}
       <section className="mx-auto grid max-w-[1320px] grid-cols-3 gap-x-3 gap-y-7 px-4 py-8 sm:grid-cols-5 sm:gap-5 sm:px-8">
         {values.map(({ icon: Icon, title, subtitle }) => (
-          <div
-            key={title}
-            className="flex flex-col items-center gap-3 text-center"
-          >
+          <div key={title} className="flex flex-col items-center gap-3 text-center">
             <div className="flex h-14 w-14 items-center justify-center rounded-full bg-gradient-to-br from-sky-500 to-sky-800 text-white shadow-md sm:h-16 sm:w-16">
               <Icon size={25} strokeWidth={2} />
             </div>
-
-            <p className="text-xs font-bold leading-5 text-slate-700 sm:text-sm">
-              {title}
-              <br />
-              {subtitle}
-            </p>
+            <p className="text-xs font-bold leading-5 text-slate-700 sm:text-sm">{title}<br />{subtitle}</p>
           </div>
         ))}
       </section>
 
-      {/* MISSION AND VISION */}
       <section className="mx-auto grid max-w-[1320px] grid-cols-1 px-0 sm:px-5 lg:grid-cols-2">
-
-        {/* DAIKIN IMAGE */}
         <div className="relative min-h-[280px] overflow-hidden bg-slate-100 sm:min-h-[365px]">
-          <img
-            src="ac-repair.jpg"
-            alt="Air conditioning equipment and technician"
-            className="absolute inset-0 h-full w-full object-cover"
-          />
-
-          <div className="absolute bottom-4 left-1/2 flex min-w-[245px] -translate-x-1/2 items-center justify-center gap-3 bg-white/95 px-6 py-3 shadow-lg">
-            <span className="text-4xl font-black text-sky-600">◢</span>
-            <div>
-              <strong className="block text-2xl font-black italic tracking-tight text-sky-700">
-                DAIKIN
-              </strong>
-              <span className="text-[10px] tracking-widest text-slate-500">
-                Perfecting the Air
-              </span>
-            </div>
-          </div>
+          <img src="/ac-repair.jpg" alt="Air conditioning repair and maintenance" className="absolute inset-0 h-full w-full object-cover" />
         </div>
-
-        {/* MISSION / VISION */}
         <div className="flex flex-col justify-center gap-8 bg-sky-50 px-6 py-10 sm:px-9 lg:px-10">
           <article className="flex items-start gap-4">
-            <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-sky-500 to-sky-800 text-white shadow-md">
-              <Target size={27} />
-            </div>
-
+            <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-sky-500 to-sky-800 text-white shadow-md"><Target size={27} /></div>
             <div>
-              <h3 className="mb-2 text-xl font-extrabold text-[#102e55]">
-                Our Mission
-              </h3>
-              <p className="max-w-[460px] text-sm leading-6 text-slate-600">
-                To provide reliable, affordable and professional AC service
-                with a focus on quality, integrity and customer satisfaction.
-              </p>
+              <h3 className="mb-2 text-xl font-extrabold text-[#102e55]">Our Mission</h3>
+              <p className="max-w-[460px] text-sm leading-6 text-slate-600">To make AC service enquiries clear and straightforward, with service scope and charges discussed before work begins.</p>
             </div>
           </article>
-
           <article className="flex items-start gap-4">
-            <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-sky-500 to-sky-800 text-white shadow-md">
-              <Eye size={27} />
-            </div>
-
+            <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-sky-500 to-sky-800 text-white shadow-md"><Eye size={27} /></div>
             <div>
-              <h3 className="mb-2 text-xl font-extrabold text-[#102e55]">
-                Our Vision
-              </h3>
-              <p className="max-w-[460px] text-sm leading-6 text-slate-600">
-                To be the most trusted AC service provider in Ahmedabad,
-                known for excellence, reliability and long-term customer
-                relationships.
-              </p>
+              <h3 className="mb-2 text-xl font-extrabold text-[#102e55]">Our Vision</h3>
+              <p className="max-w-[460px] text-sm leading-6 text-slate-600">To build lasting customer relationships through clear communication and dependable AC service support in Ahmedabad.</p>
             </div>
           </article>
         </div>
       </section>
 
-      {/* BRANDS */}
       <section className="mx-auto max-w-[1320px] px-4 py-9 sm:px-7">
-        <h2 className="mb-6 text-center text-xl font-extrabold text-[#102e55] sm:text-2xl">
-          We Service Multiple AC Brands
-        </h2>
-
+        <h2 className="mb-6 text-center text-xl font-extrabold text-[#102e55] sm:text-2xl">Ask Us About Your AC Brand</h2>
+        <p className="mx-auto mb-5 max-w-2xl text-center text-sm leading-6 text-slate-600">Brand names shown are examples only. Contact CoolCare with your AC brand and model to confirm service availability.</p>
         <div className="grid grid-cols-2 gap-2 sm:grid-cols-5 sm:gap-3">
           {brands.map((brand) => (
-            <div
-              key={brand.name}
-              className="flex h-[62px] items-center justify-center rounded border border-slate-200 bg-white px-2 text-center transition duration-200 hover:-translate-y-1 hover:border-sky-400 hover:shadow-md"
-            >
+            <div key={brand.name} className="flex h-[62px] items-center justify-center rounded border border-slate-200 bg-white px-2 text-center transition duration-200 hover:-translate-y-1 hover:border-sky-400 hover:shadow-md">
               <span className={brand.style}>{brand.name}</span>
             </div>
           ))}
         </div>
       </section>
 
-      {/* BOTTOM CTA */}
       <section className="bg-gradient-to-r from-[#075b9c] to-[#087fbd] px-5 py-6 text-white sm:px-10">
         <div className="mx-auto flex max-w-[1200px] flex-col items-center justify-between gap-5 sm:flex-row">
-
           <div className="flex items-center gap-4">
-            <div className="relative flex h-14 w-14 shrink-0 items-center justify-center">
-              <HandHeart size={39} />
-              <Wrench className="absolute right-0 top-0" size={19} />
-            </div>
-
+            <div className="relative flex h-14 w-14 shrink-0 items-center justify-center"><HandHeart size={39} /><Wrench className="absolute right-0 top-0" size={19} /></div>
             <div>
-              <h2 className="text-lg font-extrabold leading-snug">
-                Reliable Service for Every Brand.
-              </h2>
-              <p className="mt-1 text-sm text-sky-100">
-                Special Expertise in Daikin.
-              </p>
+              <h2 className="text-lg font-extrabold leading-snug">Independent AC Service in Ahmedabad</h2>
+              <p className="mt-1 text-sm text-sky-100">Share your AC details and check service availability.</p>
             </div>
           </div>
-
-  <a
-  href="/contact"
-  style={{
-    backgroundColor: "#ffffff",
-    color: "#075b9c",
-  }}
-  className="inline-flex w-full items-center justify-center gap-2 rounded px-6 py-3 text-sm font-extrabold shadow-sm transition duration-200 hover:-translate-y-0.5 hover:bg-sky-50 sm:w-auto"
->
-  <span style={{ color: "#075b9c" }}>Book a Service</span>
-  <ArrowRight size={17} color="#075b9c" />
-</a>
+          <a href="/contact" className="inline-flex w-full items-center justify-center gap-2 rounded bg-white px-6 py-3 text-sm font-extrabold text-[#075b9c] shadow-sm transition duration-200 hover:-translate-y-0.5 hover:bg-sky-50 sm:w-auto">
+            <span>Book a Service</span><ArrowRight size={17} />
+          </a>
         </div>
       </section>
     </div>

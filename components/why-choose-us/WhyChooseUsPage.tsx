@@ -15,37 +15,37 @@ import {
 const reasons = [
   {
     icon: Snowflake,
-    title: "Daikin Specialists",
+    title: "AC Service for Multiple Brands",
     description:
-      "In-depth knowledge and experience in Daikin AC systems.",
+      "Contact us with your AC brand and model to discuss service options.",
   },
   {
     icon: GraduationCap,
-    title: "Trained & Experienced Technicians",
+    title: "Service Enquiries Made Clear",
     description:
-      "Skilled professionals with regular training.",
+      "Share your AC details and location so the service requirement can be understood.",
   },
   {
     icon: ShieldCheck,
-    title: "Genuine Spare Parts",
+    title: "Parts Options Explained",
     description:
-      "We use original and high-quality parts for better performance.",
+      "We discuss suitable replacement options before proceeding with repairs.",
   },
   {
     icon: Clock,
-    title: "Quick & Reliable Service",
+    title: "Ahmedabad Service Coverage",
     description:
-      "Fast response across Ahmedabad.",
+      "Contact us to confirm availability for your area.",
   },
   {
     icon: CircleDollarSign,
-    title: "Competitive & Transparent Pricing",
+    title: "Pricing Discussed Before Work",
     description:
-      "No hidden charges. Honest pricing.",
+      "Ask for the applicable service charges before confirming work.",
   },
   {
     icon: HeartHandshake,
-    title: "100% Customer Satisfaction",
+    title: "Customer-Focused Service",
     description:
       "Your comfort and trust keep us going.",
   },
@@ -54,23 +54,23 @@ const reasons = [
 const statistics = [
   {
     icon: Users,
-    value: "1000+",
-    label: "Happy Customers",
+    value: "Ahmedabad",
+    label: "Service Area",
   },
   {
     icon: CalendarCheck,
-    value: "5+ Years",
-    label: "of Experience",
+    value: "Multiple",
+    label: "AC service categories",
   },
   {
     icon: UserRoundCheck,
-    value: "Expert",
-    label: "Technicians",
+    value: "Call",
+    label: "To confirm availability",
   },
   {
     icon: BadgeCheck,
-    value: "Trusted",
-    label: "AC Service Partner",
+    value: "Clear",
+    label: "Service discussions",
   },
 ];
 
@@ -81,7 +81,7 @@ export default function WhyChooseUsPage() {
       {/* INTRODUCTION */}
       <section className="px-5 pb-5 pt-9 text-center sm:px-8 sm:pt-11">
         <h1 className="text-2xl font-extrabold tracking-tight text-[#092c59] sm:text-3xl">
-          Why Choose Daikin AC Service?
+          Why Choose CoolCare?
         </h1>
 
         <h2 className="mt-1 text-base font-bold text-[#0879ba] sm:text-lg">
@@ -89,9 +89,7 @@ export default function WhyChooseUsPage() {
         </h2>
 
         <p className="mx-auto mt-3 max-w-3xl text-xs leading-6 text-slate-600 sm:text-sm">
-          We go beyond just repairing ACs — we build long-term relationships
-          with our customers through trusted service, expert technicians
-          and genuine solutions.
+          We focus on understanding the AC issue, explaining service options and confirming availability before work begins.
         </p>
       </section>
 
@@ -101,14 +99,14 @@ export default function WhyChooseUsPage() {
         {/* LEFT: TECHNICIAN IMAGE */}
         <div className="relative min-h-[350px] overflow-hidden rounded-md bg-slate-100 sm:min-h-[430px] lg:min-h-[480px]">
           <img
-            src="ac-repair.jpg"
+            src="/ac-repair.jpg"
             alt="Professional AC service technician"
             className="absolute inset-0 h-full w-full object-cover object-center"
           />
 
           <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#092c59]/60 to-transparent p-5 pt-16">
             <span className="inline-block rounded bg-white/95 px-3 py-2 text-sm font-extrabold text-[#0879ba]">
-              Daikin AC Service
+              CoolCare AC Service
             </span>
           </div>
         </div>

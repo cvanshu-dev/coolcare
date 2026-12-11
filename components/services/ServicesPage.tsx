@@ -84,7 +84,7 @@ export default function ServicesPage() {
             </h2>
 
             <p className="max-w-[700px] text-sm leading-6 text-slate-600 sm:text-[15px]">
-              Contact CoolCare about AC repair, installation, cleaning and
+              Contact Daikin about AC repair, installation, cleaning and
               maintenance enquiries in Ahmedabad. Service availability, scope
               and charges are confirmed for each requirement before work begins.
             </p>

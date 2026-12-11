@@ -22,9 +22,9 @@ export default function Footer() {
         <div className="footer-brand-col">
           <Link href="/" className="brand footer-brand">
             <span className="brand-mark"><Wind size={38} /></span>
-            <span className="brand-words"><strong>CoolCare</strong><small>AC SERVICE</small></span>
+            <span className="brand-words"><strong>Daikin</strong><small>AC SERVICE</small></span>
           </Link>
-          <p>Independent AC repair and maintenance services in Ahmedabad.</p>
+          <p>Daikin AC repair and maintenance services in Ahmedabad.</p>
         </div>
         <div className="footer-col">
           <h3>Quick Links</h3>
@@ -38,11 +38,11 @@ export default function Footer() {
           <h3>Contact Info</h3>
           <a href="tel:6388639424"><Phone size={14} /> 63886 39424</a>
           <p>Ahmedabad, Gujarat · Service area</p>
-          <a href="https://wa.me/916388639424" target="_blank" rel="noopener noreferrer">WhatsApp CoolCare</a>
+          <a href="https://wa.me/916388639424" target="_blank" rel="noopener noreferrer">WhatsApp Daikin</a>
         </div>
       </div>
       <div className="footer-bottom">
-        <div className="container"><span>© 2026 CoolCare. All Rights Reserved.</span><span>AC Service in Ahmedabad</span></div>
+        <div className="container"><span>© 2026 Daikin. All Rights Reserved.</span><span>AC Service in Ahmedabad</span></div>
       </div>
     </footer>
   );

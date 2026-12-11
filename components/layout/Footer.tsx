@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { MapPin, Mail, Phone, Wind } from "lucide-react";
+import { MapPin, Phone, Wind } from "lucide-react";
 
 const quickLinks = [
   ["Home", "/"], ["About Us", "/about"], ["Services", "/services"],
@@ -16,9 +16,9 @@ export default function Footer() {
         <div className="footer-brand-col">
           <Link href="/" className="brand footer-brand">
             <span className="brand-mark"><Wind size={38} /></span>
-            <span className="brand-words"><strong>Daikin</strong><small>AC SERVICE</small></span>
+            <span className="brand-words"><strong>CoolCare</strong><small>AC SERVICE</small></span>
           </Link>
-          <p>Cool Solutions for a Better Tomorrow.</p>
+          <p>Independent AC repair and maintenance services in Ahmedabad.</p>
         </div>
         <div className="footer-col">
           <h3>Quick Links</h3>
@@ -31,19 +31,12 @@ export default function Footer() {
         <div className="footer-col footer-contact">
           <h3>Contact Info</h3>
           <a href="tel:6388639424"><Phone size={14} /> 63886 39424</a>
-          <p><MapPin size={14} />  New SG Road, Gota
-             
-                  Ahmedabad, 382481</p>
-          <a href="mailto:support@Daikinacservice.in"><Mail size={14} /> support@Daikinacservice.in</a>
-       <div className="footer-socials">
-  <a href="#" aria-label="Facebook">Facebook</a>
-  <a href="#" aria-label="Instagram">Instagram</a>
-  <a href="#" aria-label="YouTube">YouTube</a>
-</div>
+          <p><MapPin size={14} /> New SG Road, Gota, Ahmedabad, Gujarat 382481</p>
+          <a href="https://wa.me/916388639424" target="_blank" rel="noopener noreferrer">WhatsApp CoolCare</a>
         </div>
       </div>
       <div className="footer-bottom">
-        <div className="container"><span>© 2026 Daikin AC Service. All Rights Reserved.</span><span>Designed for comfort.</span></div>
+        <div className="container"><span>© {new Date().getFullYear()} CoolCare. All Rights Reserved.</span><span>AC Service in Ahmedabad</span></div>
       </div>
     </footer>
   );

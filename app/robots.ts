@@ -7,23 +7,22 @@ export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
       {
-        userAgent: "*",
+        userAgent: [
+          "*",
+          "Googlebot",
+          "OAI-SearchBot",
+          "ChatGPT-User",
+          "Claude-SearchBot",
+          "Claude-User",
+          "PerplexityBot",
+          "Perplexity-User",
+        ],
         allow: "/",
         disallow: ["/api/", "/admin/"],
       },
-      // OpenAI search crawler and user-triggered page fetches.
-      { userAgent: "OAI-SearchBot", allow: "/" },
-      { userAgent: "ChatGPT-User", allow: "/" },
-      // Keep model-training crawlers separate from search retrieval. Search access remains allowed above.
+      // Search access is separate from model-training access.
       { userAgent: "GPTBot", disallow: "/" },
-      // Other AI-assisted search and retrieval crawlers.
-      { userAgent: "Claude-SearchBot", allow: "/" },
       { userAgent: "ClaudeBot", disallow: "/" },
-      { userAgent: "Claude-User", allow: "/" },
-      { userAgent: "PerplexityBot", allow: "/" },
-      { userAgent: "Perplexity-User", allow: "/" },
-      // Google search indexing.
-      { userAgent: "Googlebot", allow: "/" },
     ],
     sitemap,
     host: IS_INDEXABLE ? SITE_URL : undefined,

@@ -3,6 +3,7 @@ import { Inter, Poppins } from "next/font/google";
 import "./globals.css";
 import { IS_INDEXABLE, SITE_URL } from "@/lib/site";
 import LocalBusinessJsonLd from "@/components/seo/LocalBusinessJsonLd";
+import GoogleAnalytics from "@/components/seo/GoogleAnalytics";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const poppins = Poppins({ subsets: ["latin"], weight: ["400", "500", "600", "700", "800"], variable: "--font-poppins" });
@@ -41,6 +42,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <html lang="en">
       <body className={`${inter.variable} ${poppins.variable}`}>
         {IS_INDEXABLE ? <LocalBusinessJsonLd /> : null}
+        <GoogleAnalytics />
         {children}
       </body>
     </html>

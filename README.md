@@ -1,36 +1,81 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# CoolCare — AC Service Website
 
-## Getting Started
+Next.js website for CoolCare, an independent AC service business serving Ahmedabad, Gujarat.
 
-First, run the development server:
+## Stack
+
+- Next.js 16.4.6 App Router
+- React 19
+- TypeScript
+- Tailwind CSS 4
+- Vercel deployment
+
+## Local development
 
 ```bash
+npm install
+cp .env.example .env.local
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Quality checks
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run typecheck
+npm run lint
+npm run build
+```
 
-## Learn More
+## Environment variables
 
-To learn more about Next.js, take a look at the following resources:
+See `.env.example`.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- `NEXT_PUBLIC_SITE_URL`: canonical website origin.
+- `NEXT_PUBLIC_INDEXING_ENABLED`: keep false on preview/staging. Enable only after the permanent domain is connected and verified.
+- `NEXT_PUBLIC_GA_MEASUREMENT_ID`: reserved for GA4 setup after an analytics property is created and privacy/consent handling is agreed.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Never commit `.env.local`, database credentials, API keys or other secrets.
 
-## Deploy on Vercel
+## Main routes
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- `/` — Homepage
+- `/about` — About CoolCare
+- `/services` — Service overview
+- `/services/ac-repair` — AC repair
+- `/services/ac-installation` — AC installation
+- `/services/ac-cleaning` — AC cleaning
+- `/services/ac-maintenance` — AC maintenance
+- `/why-choose-us` — Service approach
+- `/faqs` — Frequently asked questions
+- `/contact` — Phone, WhatsApp and enquiry form
+- `/privacy-policy` — Privacy information
+- `/terms` — Website terms
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Lead handling status
+
+The current contact form prepares an enquiry and opens WhatsApp. The visitor must press Send. The website does not currently store enquiries in a database or provide an admin dashboard.
+
+A production lead-management system still requires:
+1. A selected PostgreSQL provider and database.
+2. Server-side lead API and validation.
+3. Admin authentication and protected lead dashboard.
+4. Notification provider and verified sender configuration.
+5. Database migrations, backups and retention rules.
+
+Do not claim that leads are stored until those components are deployed and tested.
+
+## SEO and deployment
+
+The temporary Vercel domain is intentionally non-indexable. Before launch:
+1. Purchase and connect the permanent domain.
+2. Set `NEXT_PUBLIC_SITE_URL` to that domain.
+3. Verify canonical URLs, robots.txt and sitemap.xml.
+4. Set `NEXT_PUBLIC_INDEXING_ENABLED=true`.
+5. Verify the domain in Google Search Console and submit the sitemap.
+6. Create and verify the Google Business Profile using accurate business details.
+
+## Business accuracy
+
+CoolCare is an independent AC service business. Do not describe it as an authorised Daikin service centre or imply manufacturer affiliation. Confirm service availability, charges, warranty terms, business hours, phone number and public address before publishing or advertising them.

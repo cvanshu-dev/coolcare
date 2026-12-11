@@ -7,7 +7,6 @@ import {
   Gauge,
   Settings,
   ArrowRight,
-  Phone,
 } from "lucide-react";
 
 const services = [

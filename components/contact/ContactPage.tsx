@@ -56,7 +56,7 @@ export default function ContactPage() {
           <div className="space-y-8">
             <div className="flex items-start gap-4">
               <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-sky-500 to-sky-800 text-white shadow-md"><Phone size={22} /></div>
-              <div><h2 className="text-base font-extrabold text-[#102e55]">Call Us</h2><a href="tel:6388639424" className="mt-1 block text-sm font-bold text-slate-700 hover:text-sky-700">63886 39424</a><p className="mt-1 text-xs text-slate-500">Mon - Sat: 9:00 AM - 8:00 PM</p></div>
+              <div><h2 className="text-base font-extrabold text-[#102e55]">Call Us</h2><a href="tel:6388639424" className="mt-1 block text-sm font-bold text-slate-700 hover:text-sky-700">63886 39424</a><p className="mt-1 text-xs text-slate-500">Call to confirm current service availability.</p></div>
             </div>
             <div className="flex items-start gap-4">
               <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-sky-500 to-sky-800 text-white shadow-md"><MapPin size={22} /></div>

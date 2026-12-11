@@ -146,8 +146,9 @@ export default function AboutPage() {
       {/* BRANDS */}
       <section className="mx-auto max-w-[1320px] px-4 py-9 sm:px-7">
         <h2 className="mb-6 text-center text-xl font-extrabold text-[#102e55] sm:text-2xl">
-          We Service Multiple AC Brands
+          Ask Us About Your AC Brand
         </h2>
+        <p className="mx-auto mb-5 max-w-2xl text-center text-sm leading-6 text-slate-600">Brand names shown are examples only. Contact CoolCare with your AC brand and model to confirm service availability.</p>
 
         <div className="grid grid-cols-2 gap-2 sm:grid-cols-5 sm:gap-3">
           {brands.map((brand) => (

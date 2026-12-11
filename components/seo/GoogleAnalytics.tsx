@@ -1,7 +1,7 @@
 "use client";
 
 import Script from "next/script";
-import { useEffect, useState } from "react";
+import { useEffect, useSyncExternalStore } from "react";
 
 type ConsentChoice = "accepted" | "rejected" | null;
 
@@ -13,20 +13,33 @@ declare global {
 }
 
 const CONSENT_KEY = "coolcare-analytics-consent";
+const CONSENT_EVENT = "coolcare-analytics-consent-change";
+
+function subscribeToConsent(callback: () => void) {
+  window.addEventListener("storage", callback);
+  window.addEventListener(CONSENT_EVENT, callback);
+  return () => {
+    window.removeEventListener("storage", callback);
+    window.removeEventListener(CONSENT_EVENT, callback);
+  };
+}
+
+function getConsentSnapshot(): ConsentChoice {
+  const stored = window.localStorage.getItem(CONSENT_KEY);
+  return stored === "accepted" || stored === "rejected" ? stored : null;
+}
+
+function getServerConsentSnapshot(): ConsentChoice {
+  return null;
+}
 
 export default function GoogleAnalytics() {
   const measurementId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
-  const [choice, setChoice] = useState<ConsentChoice>(null);
-  const [loadedChoice, setLoadedChoice] = useState(false);
-
-  useEffect(() => {
-    if (!measurementId) return;
-    const stored = window.localStorage.getItem(CONSENT_KEY);
-    if (stored === "accepted" || stored === "rejected") {
-      setChoice(stored);
-    }
-    setLoadedChoice(true);
-  }, [measurementId]);
+  const choice = useSyncExternalStore(
+    subscribeToConsent,
+    getConsentSnapshot,
+    getServerConsentSnapshot
+  );
 
   useEffect(() => {
     if (choice !== "accepted" || !measurementId) return;
@@ -55,7 +68,7 @@ export default function GoogleAnalytics() {
 
   const choose = (nextChoice: Exclude<ConsentChoice, null>) => {
     window.localStorage.setItem(CONSENT_KEY, nextChoice);
-    setChoice(nextChoice);
+    window.dispatchEvent(new Event(CONSENT_EVENT));
   };
 
   if (!measurementId) return null;
@@ -77,7 +90,7 @@ export default function GoogleAnalytics() {
         </>
       ) : null}
 
-      {loadedChoice && choice === null ? (
+      {choice === null ? (
         <aside
           aria-label="Analytics cookie preferences"
           className="fixed inset-x-3 bottom-3 z-[100] mx-auto max-w-3xl rounded-xl border border-slate-200 bg-white p-4 shadow-2xl sm:inset-x-6 sm:p-5"

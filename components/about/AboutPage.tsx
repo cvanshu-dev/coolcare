@@ -55,13 +55,7 @@ export default function AboutPage() {
             </h2>
 
             <p className="max-w-[590px] text-sm leading-7 text-slate-600 sm:text-[15px]">
-              At CoolCare, we are passionate about keeping your
-              spaces cool, comfortable and healthy. We specialize in{" "}
-              <strong className="text-slate-800">Daikin AC service</strong>{" "}
-              and also provide expert service and repair for all major AC
-              brands. With a team of skilled technicians and a customer-first
-              approach, we ensure high-quality service, transparent pricing
-              and complete satisfaction.
+              CoolCare provides independent air conditioning repair, installation, cleaning and maintenance enquiries across Ahmedabad. Contact us with your AC brand, model, issue and location to discuss the appropriate service.
             </p>
           </div>
 
@@ -107,25 +101,9 @@ export default function AboutPage() {
       {/* MISSION AND VISION */}
       <section className="mx-auto grid max-w-[1320px] grid-cols-1 px-0 sm:px-5 lg:grid-cols-2">
 
-        {/* DAIKIN IMAGE */}
+        {/* AC service image */}
         <div className="relative min-h-[280px] overflow-hidden bg-slate-100 sm:min-h-[365px]">
-          <img
-            src="/ac-repair.jpg"
-            alt="Air conditioning equipment and technician"
-            className="absolute inset-0 h-full w-full object-cover"
-          />
-
-          <div className="absolute bottom-4 left-1/2 flex min-w-[245px] -translate-x-1/2 items-center justify-center gap-3 bg-white/95 px-6 py-3 shadow-lg">
-            <span className="text-4xl font-black text-sky-600">◢</span>
-            <div>
-              <strong className="block text-2xl font-black italic tracking-tight text-sky-700">
-                DAIKIN
-              </strong>
-              <span className="text-[10px] tracking-widest text-slate-500">
-                Perfecting the Air
-              </span>
-            </div>
-          </div>
+          <img src="/ac-repair.jpg" alt="Air conditioning repair and maintenance" className="absolute inset-0 h-full w-full object-cover" />
         </div>
 
         {/* MISSION / VISION */}

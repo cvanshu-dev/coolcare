@@ -36,7 +36,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="footer-bottom">
-        <div className="container"><span>© {new Date().getFullYear()} CoolCare. All Rights Reserved.</span><span>AC Service in Ahmedabad</span></div>
+        <div className="container"><span>© 2026 CoolCare. All Rights Reserved.</span><span>AC Service in Ahmedabad</span></div>
       </div>
     </footer>
   );

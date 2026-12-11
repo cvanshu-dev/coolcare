@@ -26,7 +26,7 @@ export default function ContactPage() {
 
     if (!name || !phone || !service || !message || !consent) return;
 
-    window.gtag?.("event", "generate_lead", { method: "whatsapp_form" });
+    window.gtag?.("event", "contact_intent", { method: "whatsapp_form" });
 
     const enquiry = [
       "Hello Daikin, I want to enquire about AC service.",

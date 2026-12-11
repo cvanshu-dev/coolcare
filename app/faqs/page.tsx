@@ -1,12 +1,15 @@
 import type { Metadata } from "next";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import PageJsonLd from "@/components/seo/PageJsonLd";
+import { createPageMetadata } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "AC Service FAQs | Daikin Ahmedabad",
-  description: "Answers to common questions about contacting Daikin for AC repair, installation, cleaning and maintenance services in Ahmedabad.",
-  alternates: { canonical: "/faqs" },
-};
+export const metadata: Metadata = createPageMetadata({
+  title: "AC Service FAQs in Ahmedabad",
+  description:
+    "Answers about AC repair, installation, cleaning and maintenance enquiries in Ahmedabad, including service areas, booking, charges and availability.",
+  path: "/faqs",
+});
 
 const faqs = [
   { q: "How do I book an AC service with Daikin?", a: "Call 63886 39424 or use the WhatsApp link on this website. Share your AC brand, model, issue and area. Your appointment is not confirmed until Daikin responds and agrees on the details." },
@@ -35,6 +38,11 @@ export default function FAQsPage() {
 
   return (
     <>
+      <PageJsonLd
+        name="AC Service FAQs in Ahmedabad"
+        description="Answers about AC repair, installation, cleaning and maintenance enquiries in Ahmedabad, including service areas, booking, charges and availability."
+        path="/faqs"
+      />
       <Navbar />
       <main className="bg-white">
         <script

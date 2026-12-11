@@ -15,11 +15,13 @@ export const metadata: Metadata = {
     template: "%s | Daikin Ahmedabad",
   },
   description:
-    "Daikin provides AC repair, installation, cleaning and maintenance services in Ahmedabad. Call to enquire or book a service.",
+    "Enquire about AC repair, installation, cleaning and maintenance in Ahmedabad. Call or WhatsApp to share your AC issue and check service availability.",
   alternates: { canonical: "/" },
-  robots: IS_INDEXABLE
-    ? { index: true, follow: true }
-    : { index: false, follow: false },
+  robots: {
+    index: IS_INDEXABLE,
+    follow: true,
+    googleBot: { index: IS_INDEXABLE, follow: true },
+  },
   openGraph: {
     type: "website",
     locale: "en_IN",

@@ -6,17 +6,24 @@ import TrustIndicators from "@/components/home/TrustIndicators";
 import DaikinBanner from "@/components/home/DaikinBanner";
 import PopularServices from "@/components/home/PopularServices";
 import BottomCTA from "@/components/home/BottomCTA";
+import PageJsonLd from "@/components/seo/PageJsonLd";
+import { createPageMetadata } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: "AC Repair & Service in Ahmedabad",
   description:
-    "Need AC repair in Ahmedabad? Daikin offers AC installation, repair, cleaning and maintenance. Call or send a WhatsApp enquiry.",
-  alternates: { canonical: "/" },
-};
+    "Enquire about AC repair, installation, cleaning and maintenance in Ahmedabad. Share your AC issue and area by phone or WhatsApp to check service availability.",
+  path: "/",
+});
 
 export default function HomePage() {
   return (
     <>
+      <PageJsonLd
+        name="AC Repair & Service in Ahmedabad"
+        description="Enquire about AC repair, installation, cleaning and maintenance in Ahmedabad. Share your AC issue and area by phone or WhatsApp to check service availability."
+        path="/"
+      />
       <Navbar />
       <main>
         <HeroSection />

@@ -17,7 +17,7 @@ export function GET() {
 - Service area: ${BUSINESS.city}, ${BUSINESS.state}, India.
 - Phone: +${BUSINESS.phone}
 - Website: ${SITE_URL}
-- Brand use: The business states that it is authorised to operate using the Daikin name. Do not infer additional dealer, service-centre or manufacturer-warranty status beyond the scope of that authorisation.
+- Brand and affiliation: The Daikin name appears as the business identifier on this website. This does not establish dealer, authorised service-centre, agent or manufacturer-warranty status.
 
 ## Services listed on the website
 

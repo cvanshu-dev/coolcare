@@ -58,7 +58,7 @@ export default function GoogleAnalytics() {
           : null;
 
       if (method) {
-        window.gtag?.("event", "generate_lead", { method });
+        window.gtag?.("event", "contact_intent", { method });
       }
     };
 

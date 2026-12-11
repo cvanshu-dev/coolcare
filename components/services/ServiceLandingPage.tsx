@@ -8,7 +8,16 @@ type ServiceLandingPageProps = {
   symptoms: string[];
   details: string[];
   bookingNote: string;
+  path: string;
+  faqs: { question: string; answer: string }[];
 };
+
+const relatedServices = [
+  { title: "AC repair", href: "/services/ac-repair" },
+  { title: "AC installation", href: "/services/ac-installation" },
+  { title: "AC cleaning", href: "/services/ac-cleaning" },
+  { title: "AC maintenance", href: "/services/ac-maintenance" },
+];
 
 export default function ServiceLandingPage({
   title,
@@ -16,13 +25,17 @@ export default function ServiceLandingPage({
   symptoms,
   details,
   bookingNote,
+  path,
+  faqs,
 }: ServiceLandingPageProps) {
   const serviceData = {
     "@context": "https://schema.org",
     "@type": "Service",
+    "@id": `${SITE_URL}${path}#service`,
     name: title,
     serviceType: title,
     description: intro,
+    url: `${SITE_URL}${path}`,
     areaServed: {
       "@type": "City",
       name: BUSINESS.city,
@@ -32,8 +45,20 @@ export default function ServiceLandingPage({
       "@id": `${SITE_URL}/#business`,
       name: BUSINESS.name,
       url: SITE_URL,
-      telephone: `+${BUSINESS.phone}`,
+      telephone: `+91${BUSINESS.phone}`,
     },
+  };
+  const faqStructuredData = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.answer,
+      },
+    })),
   };
 
   return (
@@ -42,6 +67,14 @@ export default function ServiceLandingPage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceData).replace(/</g, "\\u003c") }}
       />
+      {faqs.length ? (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(faqStructuredData).replace(/</g, "\\u003c"),
+          }}
+        />
+      ) : null}
       <section className="bg-gradient-to-r from-white to-sky-50">
         <div className="mx-auto max-w-[1200px] px-5 py-12 sm:px-8 lg:py-16">
           <p className="text-xs font-extrabold uppercase tracking-[2px] text-sky-700">Daikin · Ahmedabad</p>
@@ -69,6 +102,42 @@ export default function ServiceLandingPage({
           </ul>
           <p className="mt-5 rounded-md bg-white p-4 text-sm leading-6 text-slate-600">{bookingNote}</p>
         </article>
+      </section>
+
+      <section className="mx-auto grid max-w-[1200px] gap-8 px-5 pb-12 sm:px-8 lg:grid-cols-2">
+        <article>
+          <h2 className="text-xl font-extrabold text-[#102e55]">Questions about {title.toLowerCase()}</h2>
+          <div className="mt-4 space-y-4">
+            {faqs.map((faq) => (
+              <div key={faq.question}>
+                <h3 className="font-bold text-[#102e55]">{faq.question}</h3>
+                <p className="mt-1 text-sm leading-6 text-slate-600">{faq.answer}</p>
+              </div>
+            ))}
+          </div>
+        </article>
+        <aside className="rounded-lg border border-slate-200 bg-slate-50 p-6">
+          <h2 className="text-xl font-extrabold text-[#102e55]">Other AC services in Ahmedabad</h2>
+          <ul className="mt-4 space-y-2">
+            {relatedServices
+              .filter((service) => service.href !== path)
+              .map((service) => (
+                <li key={service.href}>
+                  <Link href={service.href} className="text-sm font-semibold text-sky-700 underline decoration-sky-200 underline-offset-4 hover:text-sky-900">
+                    {service.title} in Ahmedabad
+                  </Link>
+                </li>
+              ))}
+            <li>
+              <Link href="/faqs" className="text-sm font-semibold text-sky-700 underline decoration-sky-200 underline-offset-4 hover:text-sky-900">
+                View all AC service FAQs
+              </Link>
+            </li>
+          </ul>
+          <p className="mt-4 text-sm leading-6 text-slate-600">
+            Availability and service coverage depend on your location. Share your Ahmedabad locality or PIN code when you enquire.
+          </p>
+        </aside>
       </section>
 
       <section className="bg-[#075b9c] px-5 py-10 text-white sm:px-8">

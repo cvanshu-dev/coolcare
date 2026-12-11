@@ -1,15 +1,18 @@
 import type { Metadata } from "next";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import PageJsonLd from "@/components/seo/PageJsonLd";
+import { createPageMetadata } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: "Privacy Policy",
-  description: "Read how Daikin handles information shared through its AC service enquiry website.",
-  alternates: { canonical: "/privacy-policy" },
-};
+  description:
+    "Read how contact details and other information shared through the AC service enquiry website may be used.",
+  path: "/privacy-policy",
+});
 
 export default function PrivacyPolicyPage() {
-  return <><Navbar /><main className="bg-white"><section className="mx-auto max-w-[900px] px-5 py-12 sm:px-8 sm:py-16"><h1 className="text-3xl font-extrabold text-[#092c59]">Privacy Policy</h1><p className="mt-3 text-sm text-slate-500">Last updated: 11 December 2026</p><div className="mt-8 space-y-7 text-sm leading-7 text-slate-700">
+  return <><PageJsonLd name="Privacy Policy" description="Read how contact details and other information shared through the AC service enquiry website may be used." path="/privacy-policy" /><Navbar /><main className="bg-white"><section className="mx-auto max-w-[900px] px-5 py-12 sm:px-8 sm:py-16"><h1 className="text-3xl font-extrabold text-[#092c59]">Privacy Policy</h1><p className="mt-3 text-sm text-slate-500">Last updated: 11 December 2026</p><div className="mt-8 space-y-7 text-sm leading-7 text-slate-700">
     <section><h2 className="text-lg font-bold text-[#102e55]">1. Information you provide</h2><p>When you contact Daikin, you may choose to share your name, phone number, area or address, AC brand and model, service requirement, and other details needed to respond to your enquiry.</p></section>
     <section><h2 className="text-lg font-bold text-[#102e55]">2. How the current enquiry form works</h2><p>The website enquiry form currently prepares a message and opens WhatsApp. It does not submit the form to a Daikin website database. You must press Send in WhatsApp to transmit the message. WhatsApp and its providers process information under their own terms and privacy policy.</p></section>
     <section><h2 className="text-lg font-bold text-[#102e55]">3. How information may be used</h2><p>Information you send directly to Daikin may be used to respond to your enquiry, check service availability, discuss estimates and appointments, coordinate a visit, and provide customer support related to the request.</p></section>

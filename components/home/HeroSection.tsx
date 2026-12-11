@@ -33,7 +33,7 @@ export default function HeroSection() {
         </div>
       </div>
       <div className="relative min-h-[270px] overflow-hidden bg-[linear-gradient(135deg,#e5f3fa,#b9dced_55%,#eaf5fa)] min-[641px]:min-h-[405px]">
-        <img src="/ac-repair.jpg" alt="Air conditioning repair service" className="absolute inset-0 h-full w-full object-cover" />
+        <img src="/ac-repair.webp" alt="Air conditioning repair service" className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute bottom-[28px] right-[8%] font-[var(--font-poppins)] text-[19px] leading-[1.15] text-[#092d58]">Better Air<br /><strong className="text-[23px]">Happier Living</strong></div>
       </div>
     </section>

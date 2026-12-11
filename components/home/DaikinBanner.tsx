@@ -8,7 +8,7 @@ export default function DaikinBanner() {
           <a href="/contact" className="inline-flex rounded bg-[#0876b9] px-4 py-2 text-sm font-bold text-white hover:bg-[#075b9c]">Enquire About Service</a>
         </div>
         <div className="relative min-h-[165px] overflow-hidden min-[641px]:min-h-[220px]">
-          <img src="/ac.png" alt="Air conditioning unit" className="absolute inset-0 h-full w-full object-cover object-center" />
+          <img src="/ac.webp" alt="Air conditioning unit" className="absolute inset-0 h-full w-full object-cover object-center" />
         </div>
       </div>
     </section>

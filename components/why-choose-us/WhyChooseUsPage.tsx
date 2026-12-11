@@ -99,7 +99,7 @@ export default function WhyChooseUsPage() {
         {/* LEFT: TECHNICIAN IMAGE */}
         <div className="relative min-h-[350px] overflow-hidden rounded-md bg-slate-100 sm:min-h-[430px] lg:min-h-[480px]">
           <img
-            src="/ac-repair.jpg"
+            src="/ac-repair.webp"
             alt="Professional AC service technician"
             className="absolute inset-0 h-full w-full object-cover object-center"
           />

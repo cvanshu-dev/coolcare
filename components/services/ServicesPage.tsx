@@ -16,7 +16,7 @@ const services = [
     description:
       "Discuss installation requirements, equipment details and site conditions before arranging a visit.",
     image:
-      "/ac-i.png",
+      "/ac-i.webp",
     icon: AirVent,
   },
   {
@@ -92,7 +92,7 @@ export default function ServicesPage() {
 
           <div className="relative hidden h-full min-h-[245px] overflow-hidden lg:block">
             <img
-              src="/ac.png"
+              src="/ac.webp"
               alt="Air conditioning unit"
               className="absolute inset-0 h-full w-full object-cover"
             />

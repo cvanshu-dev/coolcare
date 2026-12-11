@@ -80,7 +80,7 @@ export default function ServicesPage() {
 
             <p className="max-w-[700px] text-sm leading-6 text-slate-600 sm:text-[15px]">
               From installation to maintenance, we provide end-to-end air
-              conditioning services for Daikin and all leading brands. Our
+              conditioning services for multiple AC brands. Our
               expert team ensures your AC runs efficiently, keeping you
               comfortable all year round.
             </p>
@@ -88,7 +88,7 @@ export default function ServicesPage() {
 
           <div className="relative hidden h-full min-h-[245px] overflow-hidden lg:block">
             <img
-              src="ac.png"
+              src="/ac.png"
               alt="Air conditioning unit"
               className="absolute inset-0 h-full w-full object-cover"
             />
@@ -169,7 +169,7 @@ export default function ServicesPage() {
               Need Expert AC Service?
             </h2>
             <p className="mt-1 text-sm text-sky-100">
-              Get professional support for your Daikin or any AC brand.
+              Get professional support for your AC.
             </p>
           </div>
 

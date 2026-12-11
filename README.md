@@ -63,12 +63,13 @@ The temporary Vercel domain is intentionally non-indexable. Before public launch
 
 1. Purchase and connect the permanent domain.
 2. Set `NEXT_PUBLIC_SITE_URL` to the permanent HTTPS domain.
-3. Verify canonical URLs, `robots.txt` and `sitemap.xml`.
-4. Set `NEXT_PUBLIC_INDEXING_ENABLED=true` only after the permanent domain is live.
-5. Verify the domain in Google Search Console and submit `/sitemap.xml`.
-6. Create and verify the Google Business Profile using accurate business details and the correct service-area or storefront configuration.
-7. Add a GA4 measurement ID only after creating the analytics property and reviewing the privacy notice.
-8. Confirm the business phone number, service coverage, working hours and service availability before advertising.
+3. Verify canonical URLs, `robots.txt`, `sitemap.xml` and `/llms.txt`.
+4. Confirm the production robots rules allow the search and AI retrieval crawlers you intend to reach the public pages.
+5. Set `NEXT_PUBLIC_INDEXING_ENABLED=true` only after the permanent domain is live.
+6. Verify the domain in Google Search Console and submit `/sitemap.xml`.
+7. Create and verify the Google Business Profile using accurate business details and the correct service-area or storefront configuration.
+8. Add a GA4 measurement ID only after creating the analytics property and reviewing the privacy notice.
+9. Confirm the business phone number, service coverage, working hours and service availability before advertising.
 
 ## Business accuracy
 

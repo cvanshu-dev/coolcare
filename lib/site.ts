@@ -1,4 +1,4 @@
-const defaultSiteUrl = "https://coolcare-zeta.vercel.app";
+const defaultSiteUrl = "https://daikin-zeta.vercel.app";
 
 export const SITE_URL = (
   process.env.NEXT_PUBLIC_SITE_URL || defaultSiteUrl
@@ -11,9 +11,9 @@ export const IS_INDEXABLE =
   !hostname.endsWith("vercel.app");
 
 export const BUSINESS = {
-  name: "CoolCare",
+  name: "Daikin",
   description:
-    "Independent air conditioning repair, installation, cleaning and maintenance services in Ahmedabad.",
+    "Daikin air conditioning repair, installation, cleaning and maintenance services in Ahmedabad.",
   phone: "6388639424",
   displayPhone: "63886 39424",
   whatsappNumber: "916388639424",

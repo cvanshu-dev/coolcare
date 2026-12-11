@@ -11,11 +11,11 @@ const poppins = Poppins({ subsets: ["latin"], weight: ["400", "500", "600", "700
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "AC Repair & Service in Ahmedabad | CoolCare",
-    template: "%s | CoolCare Ahmedabad",
+    default: "AC Repair & Service in Ahmedabad | Daikin",
+    template: "%s | Daikin Ahmedabad",
   },
   description:
-    "CoolCare provides independent AC repair, installation, cleaning and maintenance services in Ahmedabad. Call to enquire or book a service.",
+    "Daikin provides AC repair, installation, cleaning and maintenance services in Ahmedabad. Call to enquire or book a service.",
   alternates: { canonical: "/" },
   robots: IS_INDEXABLE
     ? { index: true, follow: true }
@@ -23,15 +23,15 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_IN",
-    siteName: "CoolCare",
-    title: "AC Repair & Service in Ahmedabad | CoolCare",
+    siteName: "Daikin",
+    title: "AC Repair & Service in Ahmedabad | Daikin",
     description:
-      "Independent AC repair, installation, cleaning and maintenance services in Ahmedabad.",
+      "AC repair, installation, cleaning and maintenance services in Ahmedabad.",
     url: SITE_URL,
   },
   twitter: {
     card: "summary_large_image",
-    title: "AC Repair & Service in Ahmedabad | CoolCare",
+    title: "AC Repair & Service in Ahmedabad | Daikin",
     description:
       "Independent AC repair, installation, cleaning and maintenance services in Ahmedabad.",
   },

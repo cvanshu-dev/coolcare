@@ -4,7 +4,6 @@ import {
   Wind,
   Phone,
   MapPin,
-  Mail,
 } from "lucide-react";
 
 const quickLinks = [

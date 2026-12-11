@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { Wind, Phone, Menu, X, ChevronRight } from "lucide-react";
 
 const navLinks = [
@@ -36,7 +36,7 @@ export default function Navbar() {
           {navLinks.map((link) => {
             const active = pathname === link.href;
             return (
-              <Link key={link.href} href={link.href} aria-current={active ? "page" : undefined}
+              <Link key={link.href} href={link.href} onClick={() => setMenuOpen(false)} aria-current={active ? "page" : undefined}
                 className={`relative whitespace-nowrap py-2 text-[13px] font-semibold transition-colors duration-200 ${active ? "text-[#0876b9] after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:bg-[#0876b9]" : "text-slate-600 hover:text-[#0876b9]"}`}>
                 {link.name}
               </Link>
@@ -62,7 +62,7 @@ export default function Navbar() {
           {navLinks.map((link) => {
             const active = pathname === link.href;
             return (
-              <Link key={link.href} href={link.href} tabIndex={menuOpen ? 0 : -1}
+              <Link key={link.href} href={link.href} onClick={() => setMenuOpen(false)} tabIndex={menuOpen ? 0 : -1}
                 aria-current={active ? "page" : undefined}
                 className={`flex min-h-12 items-center justify-between border-b border-slate-100 px-3 text-sm font-semibold transition last:border-0 ${active ? "rounded-md bg-sky-50 text-[#0876b9]" : "text-slate-700 hover:bg-slate-50 hover:text-[#0876b9]"}`}>
                 {link.name}<ChevronRight size={17} className={active ? "text-[#0876b9]" : "text-slate-400"} />

@@ -5,7 +5,7 @@ const trustItems = [
   { id: "repair", icon: Wrench, label: <>AC Repair &amp;<br />Installation</> },
   { id: "cleaning", icon: Sparkles, label: <>AC Cleaning &amp;<br />Maintenance</> },
   { id: "pricing", icon: Wallet, label: <>Discuss Charges<br />Before Work</> },
-  { id: "independent", icon: ShieldCheck, label: <>Independent AC<br />Service Business</> },
+  { id: "brand", icon: ShieldCheck, label: <>Daikin AC<br />Service Support</> },
 ];
 
 export default function TrustIndicators() {

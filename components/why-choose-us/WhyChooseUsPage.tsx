@@ -81,7 +81,7 @@ export default function WhyChooseUsPage() {
       {/* INTRODUCTION */}
       <section className="px-5 pb-5 pt-9 text-center sm:px-8 sm:pt-11">
         <h1 className="text-2xl font-extrabold tracking-tight text-[#092c59] sm:text-3xl">
-          Why Choose CoolCare?
+          Why Choose Daikin?
         </h1>
 
         <h2 className="mt-1 text-base font-bold text-[#0879ba] sm:text-lg">
@@ -106,7 +106,7 @@ export default function WhyChooseUsPage() {
 
           <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#092c59]/60 to-transparent p-5 pt-16">
             <span className="inline-block rounded bg-white/95 px-3 py-2 text-sm font-extrabold text-[#0879ba]">
-              CoolCare AC Service
+              Daikin AC Service
             </span>
           </div>
         </div>

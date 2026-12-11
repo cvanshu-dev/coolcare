@@ -4,9 +4,9 @@ import AboutPage from "@/components/about/AboutPage";
 import Footer from "@/components/layout/Footer";
 
 export const metadata: Metadata = {
-  title: "About CoolCare",
+  title: "About Daikin",
   description:
-    "Learn about CoolCare, an independent AC repair and maintenance service serving Ahmedabad.",
+    "Learn about Daikin AC repair, installation, cleaning and maintenance services serving Ahmedabad.",
   alternates: { canonical: "/about" },
 };
 

@@ -21,8 +21,9 @@ export default function ContactPage() {
     const phone = String(data.get("phone") || "").trim();
     const service = String(data.get("service") || "").trim();
     const message = String(data.get("message") || "").trim();
+    const consent = data.get("consent") === "on";
 
-    if (!name || !phone || !service || !message) return;
+    if (!name || !phone || !service || !message || !consent) return;
 
     window.gtag?.("event", "generate_lead", { method: "whatsapp_form" });
 
@@ -79,6 +80,10 @@ export default function ContactPage() {
               <div><label htmlFor="phone" className="sr-only">Phone Number</label><input id="phone" name="phone" type="tel" placeholder="Phone Number*" required pattern="[0-9+\\-\\s()]{10,15}" className="h-11 w-full rounded-md border border-slate-200 bg-white px-3 text-sm outline-none transition placeholder:text-slate-500 focus:border-sky-500 focus:ring-2 focus:ring-sky-100" /></div>
               <div><label htmlFor="service" className="sr-only">Select Service</label><select id="service" name="service" required defaultValue="" className="h-11 w-full rounded-md border border-slate-200 bg-white px-3 text-sm text-slate-600 outline-none transition focus:border-sky-500 focus:ring-2 focus:ring-sky-100"><option value="" disabled>Select Service</option>{services.map((service) => <option key={service} value={service}>{service}</option>)}</select></div>
               <div><label htmlFor="message" className="sr-only">Message</label><textarea id="message" name="message" rows={4} required maxLength={1000} placeholder="Describe your AC issue and area in Ahmedabad*" className="w-full resize-none rounded-md border border-slate-200 bg-white px-3 py-3 text-sm outline-none transition placeholder:text-slate-500 focus:border-sky-500 focus:ring-2 focus:ring-sky-100" /></div>
+              <label className="flex items-start gap-2 text-xs leading-5 text-slate-600">
+                <input name="consent" type="checkbox" required className="mt-1 h-4 w-4 shrink-0 accent-[#0876b9]" />
+                <span>I agree to share these enquiry details with CoolCare through WhatsApp. Read the <a href="/privacy-policy" target="_blank" rel="noopener noreferrer" className="font-semibold text-sky-700 underline">Privacy Policy</a>.</span>
+              </label>
               <button type="submit" className="flex h-11 w-full items-center justify-center gap-2 rounded-md bg-[#0876b9] text-sm font-bold text-white shadow-sm transition hover:bg-[#075b9c]"><Send size={16} />Continue to WhatsApp</button>
             </form>
           </div>

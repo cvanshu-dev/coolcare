@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { MapPin, Phone, Wind } from "lucide-react";
+import { Phone, Wind } from "lucide-react";
 
 const quickLinks = [
   ["Home", "/"], ["About Us", "/about"], ["Services", "/services"],
@@ -37,7 +37,7 @@ export default function Footer() {
         <div className="footer-col footer-contact">
           <h3>Contact Info</h3>
           <a href="tel:6388639424"><Phone size={14} /> 63886 39424</a>
-          <p><MapPin size={14} /> New SG Road, Gota, Ahmedabad, Gujarat 382481</p>
+          <p>Ahmedabad, Gujarat · Service area</p>
           <a href="https://wa.me/916388639424" target="_blank" rel="noopener noreferrer">WhatsApp CoolCare</a>
         </div>
       </div>

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "AC Service FAQs | CoolCare Ahmedabad",
@@ -20,5 +21,44 @@ const faqs = [
 ];
 
 export default function FAQsPage() {
-  return <><Navbar /><main className="bg-white"><section className="bg-sky-50 px-5 py-12 sm:px-8"><div className="mx-auto max-w-[1000px]"><p className="text-xs font-extrabold uppercase tracking-[2px] text-sky-700">Help Centre</p><h1 className="mt-2 text-3xl font-extrabold text-[#092c59]">AC Service FAQs</h1><p className="mt-3 max-w-2xl text-sm leading-7 text-slate-600">Common questions about AC service enquiries with CoolCare in Ahmedabad.</p></div></section><section className="mx-auto max-w-[1000px] space-y-4 px-5 py-10 sm:px-8 sm:py-14">{faqs.map((faq) => <article key={faq.q} className="rounded-lg border border-slate-200 p-5"><h2 className="font-bold text-[#102e55]">{faq.q}</h2><p className="mt-2 text-sm leading-7 text-slate-600">{faq.a}</p></article>)}</section></main><Footer /></>;
+  const faqStructuredData = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.q,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.a,
+      },
+    })),
+  };
+
+  return (
+    <>
+      <Navbar />
+      <main className="bg-white">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqStructuredData).replace(/</g, "\\u003c") }}
+        />
+        <section className="bg-sky-50 px-5 py-12 sm:px-8">
+          <div className="mx-auto max-w-[1000px]">
+            <p className="text-xs font-extrabold uppercase tracking-[2px] text-sky-700">Help Centre</p>
+            <h1 className="mt-2 text-3xl font-extrabold text-[#092c59]">AC Service FAQs</h1>
+            <p className="mt-3 max-w-2xl text-sm leading-7 text-slate-600">Common questions about AC service enquiries with CoolCare in Ahmedabad.</p>
+          </div>
+        </section>
+        <section className="mx-auto max-w-[1000px] space-y-4 px-5 py-10 sm:px-8 sm:py-14">
+          {faqs.map((faq) => (
+            <article key={faq.q} className="rounded-lg border border-slate-200 p-5">
+              <h2 className="font-bold text-[#102e55]">{faq.q}</h2>
+              <p className="mt-2 text-sm leading-7 text-slate-600">{faq.a}</p>
+            </article>
+          ))}
+        </section>
+      </main>
+      <Footer />
+    </>
+  );
 }

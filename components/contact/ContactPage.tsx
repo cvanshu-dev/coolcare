@@ -1,6 +1,7 @@
 "use client";
 
 import type { FormEvent } from "react";
+import Link from "next/link";
 import { Phone, MapPin, Send, ArrowRight } from "lucide-react";
 
 const services = [
@@ -82,7 +83,7 @@ export default function ContactPage() {
               <div><label htmlFor="message" className="sr-only">Message</label><textarea id="message" name="message" rows={4} required maxLength={1000} placeholder="Describe your AC issue and area in Ahmedabad*" className="w-full resize-none rounded-md border border-slate-200 bg-white px-3 py-3 text-sm outline-none transition placeholder:text-slate-500 focus:border-sky-500 focus:ring-2 focus:ring-sky-100" /></div>
               <label className="flex items-start gap-2 text-xs leading-5 text-slate-600">
                 <input name="consent" type="checkbox" required className="mt-1 h-4 w-4 shrink-0 accent-[#0876b9]" />
-                <span>I agree to share these enquiry details with CoolCare through WhatsApp. Read the <a href="/privacy-policy" target="_blank" rel="noopener noreferrer" className="font-semibold text-sky-700 underline">Privacy Policy</a>.</span>
+                <span>I agree to share these enquiry details with CoolCare through WhatsApp. Read the <Link href="/privacy-policy" target="_blank" className="font-semibold text-sky-700 underline">Privacy Policy</Link>.</span>
               </label>
               <button type="submit" className="flex h-11 w-full items-center justify-center gap-2 rounded-md bg-[#0876b9] text-sm font-bold text-white shadow-sm transition hover:bg-[#075b9c]"><Send size={16} />Continue to WhatsApp</button>
             </form>

@@ -24,6 +24,8 @@ export default function ContactPage() {
 
     if (!name || !phone || !service || !message) return;
 
+    window.gtag?.("event", "generate_lead", { method: "whatsapp_form" });
+
     const enquiry = [
       "Hello CoolCare, I want to enquire about AC service.",
       "",

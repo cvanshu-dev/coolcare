@@ -6,7 +6,7 @@ import ServicesPage from "@/components/services/ServicesPage";
 export const metadata: Metadata = {
   title: "AC Services in Ahmedabad",
   description:
-    "Explore AC repair, installation, cleaning, gas filling and maintenance services from CoolCare in Ahmedabad.",
+    "Explore AC repair, installation, cleaning, gas filling and maintenance services from Daikin in Ahmedabad.",
   alternates: { canonical: "/services" },
 };
 

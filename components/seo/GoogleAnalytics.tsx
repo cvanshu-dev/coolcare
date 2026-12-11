@@ -12,8 +12,8 @@ declare global {
   }
 }
 
-const CONSENT_KEY = "coolcare-analytics-consent";
-const CONSENT_EVENT = "coolcare-analytics-consent-change";
+const CONSENT_KEY = "Daikin-analytics-consent";
+const CONSENT_EVENT = "Daikin-analytics-consent-change";
 
 function subscribeToConsent(callback: () => void) {
   window.addEventListener("storage", callback);
@@ -77,7 +77,7 @@ export default function GoogleAnalytics() {
     <>
       {choice === "accepted" ? (
         <>
-          <Script id="coolcare-gtag-init" strategy="afterInteractive">
+          <Script id="Daikin-gtag-init" strategy="afterInteractive">
             {`window.dataLayer = window.dataLayer || [];
               window.gtag = function(){window.dataLayer.push(arguments);};
               window.gtag('js', new Date());
@@ -95,7 +95,7 @@ export default function GoogleAnalytics() {
           aria-label="Analytics cookie preferences"
           className="fixed inset-x-3 bottom-3 z-[100] mx-auto max-w-3xl rounded-xl border border-slate-200 bg-white p-4 shadow-2xl sm:inset-x-6 sm:p-5"
         >
-          <p className="text-sm font-bold text-slate-900">Help us improve CoolCare</p>
+          <p className="text-sm font-bold text-slate-900">Help us improve Daikin</p>
           <p className="mt-1 text-xs leading-5 text-slate-600">
             With your permission, we use Google Analytics to understand website visits and improve the enquiry experience. Analytics is not loaded unless you accept. You can continue using the website if you reject.
           </p>

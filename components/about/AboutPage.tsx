@@ -38,17 +38,17 @@ export default function AboutPage() {
       <section className="bg-gradient-to-r from-white via-white to-sky-50">
         <div className="mx-auto grid max-w-[1440px] grid-cols-1 lg:min-h-[365px] lg:grid-cols-[1.15fr_0.85fr]">
           <div className="flex flex-col justify-center px-6 py-12 sm:px-10 lg:py-14 lg:pl-[max(40px,calc((100vw-1240px)/2))] lg:pr-10">
-            <span className="mb-3 hidden text-xs font-bold uppercase tracking-[2px] text-sky-700">About CoolCare</span>
-            <h1 className="mb-3 text-3xl font-extrabold leading-tight tracking-tight text-[#092c59] sm:text-4xl">About CoolCare</h1>
+            <span className="mb-3 hidden text-xs font-bold uppercase tracking-[2px] text-sky-700">About Daikin</span>
+            <h1 className="mb-3 text-3xl font-extrabold leading-tight tracking-tight text-[#092c59] sm:text-4xl">About Daikin</h1>
             <h2 className="mb-5 text-lg font-bold leading-snug text-[#0879ba] sm:text-xl">Your AC Service Enquiry Partner in Ahmedabad</h2>
             <p className="max-w-[590px] text-sm leading-7 text-slate-600 sm:text-[15px]">
-              CoolCare provides independent air conditioning repair, installation, cleaning and maintenance enquiries across Ahmedabad. Contact us with your AC brand, model, issue and location to discuss the appropriate service.
+              Daikin provides independent air conditioning repair, installation, cleaning and maintenance enquiries across Ahmedabad. Contact us with your AC brand, model, issue and location to discuss the appropriate service.
             </p>
           </div>
           <div className="relative min-h-[260px] overflow-hidden bg-slate-100 sm:min-h-[340px] lg:min-h-[365px]">
             <img src="/ac.png" alt="Air conditioning service" className="absolute inset-0 h-full w-full object-cover object-center" />
             <div className="absolute bottom-5 right-0 rounded-l-md bg-white px-5 py-3 shadow-lg">
-              <span className="block text-lg font-extrabold text-sky-700">CoolCare</span>
+              <span className="block text-lg font-extrabold text-sky-700">Daikin</span>
               <strong className="text-sm text-slate-700">Independent AC Service</strong>
             </div>
           </div>
@@ -90,7 +90,7 @@ export default function AboutPage() {
 
       <section className="mx-auto max-w-[1320px] px-4 py-9 sm:px-7">
         <h2 className="mb-6 text-center text-xl font-extrabold text-[#102e55] sm:text-2xl">Ask Us About Your AC Brand</h2>
-        <p className="mx-auto mb-5 max-w-2xl text-center text-sm leading-6 text-slate-600">Brand names shown are examples only. Contact CoolCare with your AC brand and model to confirm service availability.</p>
+        <p className="mx-auto mb-5 max-w-2xl text-center text-sm leading-6 text-slate-600">Brand names shown are examples only. Contact Daikin with your AC brand and model to confirm service availability.</p>
         <div className="grid grid-cols-2 gap-2 sm:grid-cols-5 sm:gap-3">
           {brands.map((brand) => (
             <div key={brand.name} className="flex h-[62px] items-center justify-center rounded border border-slate-200 bg-white px-2 text-center transition duration-200 hover:-translate-y-1 hover:border-sky-400 hover:shadow-md">

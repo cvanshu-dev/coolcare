@@ -4,9 +4,9 @@ import Footer from "@/components/layout/Footer";
 import WhyChooseUsPage from "@/components/why-choose-us/WhyChooseUsPage";
 
 export const metadata: Metadata = {
-  title: "Why Choose CoolCare",
+  title: "Why Choose Daikin",
   description:
-    "See how CoolCare approaches AC repair, installation and maintenance service enquiries across Ahmedabad.",
+    "See how Daikin approaches AC repair, installation and maintenance service enquiries across Ahmedabad.",
   alternates: { canonical: "/why-choose-us" },
 };
 

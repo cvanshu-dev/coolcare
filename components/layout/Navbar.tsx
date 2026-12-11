@@ -21,12 +21,12 @@ export default function Navbar() {
   return (
     <header className="sticky top-0 z-50 w-full border-b border-slate-100 bg-white shadow-sm">
       <div className="mx-auto flex h-[68px] max-w-[1440px] items-center justify-between gap-3 px-4 sm:h-[76px] sm:px-6 lg:px-8">
-        <Link href="/" className="flex shrink-0 items-center gap-2" aria-label="CoolCare home">
+        <Link href="/" className="flex shrink-0 items-center gap-2" aria-label="Daikin home">
           <div className="flex h-10 w-10 items-center justify-center rounded-full bg-sky-50 text-[#0876b9] sm:h-12 sm:w-12">
             <Wind size={32} strokeWidth={2.2} />
           </div>
           <div className="flex flex-col leading-none">
-            <span className="text-[19px] font-extrabold tracking-tight text-[#0876b9] sm:text-[23px]">CoolCare</span>
+            <span className="text-[19px] font-extrabold tracking-tight text-[#0876b9] sm:text-[23px]">Daikin</span>
             <span className="mt-1 text-[9px] font-extrabold tracking-[2px] text-[#092c59] sm:text-[11px]">AC SERVICE</span>
           </div>
         </Link>

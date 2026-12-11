@@ -29,7 +29,7 @@ export default function ContactPage() {
     window.gtag?.("event", "generate_lead", { method: "whatsapp_form" });
 
     const enquiry = [
-      "Hello CoolCare, I want to enquire about AC service.",
+      "Hello Daikin, I want to enquire about AC service.",
       "",
       `Name: ${name}`,
       `Phone: ${phone}`,
@@ -49,7 +49,7 @@ export default function ContactPage() {
     <div className="bg-white text-slate-800">
       <section className="bg-gradient-to-r from-white to-sky-50">
         <div className="mx-auto max-w-[1200px] px-5 pb-7 pt-10 sm:px-8 lg:pt-12">
-          <h1 className="text-3xl font-extrabold tracking-tight text-[#092c59] sm:text-4xl">Contact CoolCare</h1>
+          <h1 className="text-3xl font-extrabold tracking-tight text-[#092c59] sm:text-4xl">Contact Daikin</h1>
           <p className="mt-2 text-base font-bold text-[#0879ba] sm:text-lg">AC Repair &amp; Service Enquiries in Ahmedabad</p>
           <p className="mt-2 max-w-2xl text-sm leading-6 text-slate-600">Call or send your service details on WhatsApp. Share your locality or PIN code so service availability can be checked.</p>
         </div>
@@ -69,7 +69,7 @@ export default function ContactPage() {
             <div className="rounded-lg border border-sky-100 bg-sky-50 p-4">
               <h2 className="font-bold text-[#102e55]">Prefer WhatsApp?</h2>
               <p className="mt-1 text-sm text-slate-600">Send your AC issue and location directly.</p>
-              <a href="https://wa.me/916388639424?text=Hello%20CoolCare%2C%20I%20need%20AC%20service%20in%20Ahmedabad." target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex rounded-md bg-[#0876b9] px-4 py-2 text-sm font-bold text-white">Chat on WhatsApp</a>
+              <a href="https://wa.me/916388639424?text=Hello%20Daikin%2C%20I%20need%20AC%20service%20in%20Ahmedabad." target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex rounded-md bg-[#0876b9] px-4 py-2 text-sm font-bold text-white">Chat on WhatsApp</a>
             </div>
           </div>
 
@@ -83,7 +83,7 @@ export default function ContactPage() {
               <div><label htmlFor="message" className="sr-only">Message</label><textarea id="message" name="message" rows={4} required maxLength={1000} placeholder="Describe your AC issue and area in Ahmedabad*" className="w-full resize-none rounded-md border border-slate-200 bg-white px-3 py-3 text-sm outline-none transition placeholder:text-slate-500 focus:border-sky-500 focus:ring-2 focus:ring-sky-100" /></div>
               <label className="flex items-start gap-2 text-xs leading-5 text-slate-600">
                 <input name="consent" type="checkbox" required className="mt-1 h-4 w-4 shrink-0 accent-[#0876b9]" />
-                <span>I agree to share these enquiry details with CoolCare through WhatsApp. Read the <Link href="/privacy-policy" target="_blank" className="font-semibold text-sky-700 underline">Privacy Policy</Link>.</span>
+                <span>I agree to share these enquiry details with Daikin through WhatsApp. Read the <Link href="/privacy-policy" target="_blank" className="font-semibold text-sky-700 underline">Privacy Policy</Link>.</span>
               </label>
               <button type="submit" className="flex h-11 w-full items-center justify-center gap-2 rounded-md bg-[#0876b9] text-sm font-bold text-white shadow-sm transition hover:bg-[#075b9c]"><Send size={16} />Continue to WhatsApp</button>
             </form>
@@ -93,8 +93,8 @@ export default function ContactPage() {
 
       <section className="bg-gradient-to-r from-[#075b9c] to-[#087fbd] px-5 py-6 text-white sm:px-8">
         <div className="mx-auto flex max-w-[1200px] flex-col items-center justify-between gap-4 sm:flex-row">
-          <div><h2 className="text-xl font-extrabold">Need AC Service?</h2><p className="mt-1 text-sm text-sky-100">Call CoolCare or send a WhatsApp enquiry to check availability in Ahmedabad.</p></div>
-          <a href="tel:6388639424" className="inline-flex w-full items-center justify-center gap-2 rounded bg-white px-6 py-3 text-sm font-extrabold text-[#075b9c] shadow-sm transition hover:-translate-y-0.5 hover:bg-sky-50 sm:w-auto">Call CoolCare <ArrowRight size={17} /></a>
+          <div><h2 className="text-xl font-extrabold">Need AC Service?</h2><p className="mt-1 text-sm text-sky-100">Call Daikin or send a WhatsApp enquiry to check availability in Ahmedabad.</p></div>
+          <a href="tel:6388639424" className="inline-flex w-full items-center justify-center gap-2 rounded bg-white px-6 py-3 text-sm font-extrabold text-[#075b9c] shadow-sm transition hover:-translate-y-0.5 hover:bg-sky-50 sm:w-auto">Call Daikin <ArrowRight size={17} /></a>
         </div>
       </section>
     </div>

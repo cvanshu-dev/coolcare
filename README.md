@@ -1,6 +1,6 @@
-# CoolCare — AC Service Website
+# Daikin — AC Service Website
 
-Next.js website for CoolCare, an independent AC service business serving Ahmedabad, Gujarat.
+Next.js website for Daikin, an independent AC service business serving Ahmedabad, Gujarat.
 
 ## Stack
 
@@ -41,7 +41,7 @@ Never commit `.env.local`, API keys or other secrets.
 ## Main routes
 
 - `/` — Homepage
-- `/about` — About CoolCare
+- `/about` — About Daikin
 - `/services` — Service overview
 - `/services/ac-repair` — AC repair
 - `/services/ac-installation` — AC installation
@@ -73,4 +73,4 @@ The temporary Vercel domain is intentionally non-indexable. Before public launch
 
 ## Business accuracy
 
-CoolCare is an independent AC service business. Do not describe it as an authorised Daikin service centre or imply manufacturer affiliation. Confirm service availability, charges, warranty terms, business hours, phone number and any customer-facing address before publishing or advertising them.
+Daikin is an independent AC service business. Do not describe it as an authorised Daikin service centre or imply manufacturer affiliation. Confirm service availability, charges, warranty terms, business hours, phone number and any customer-facing address before publishing or advertising them.

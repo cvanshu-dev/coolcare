@@ -62,7 +62,7 @@ export default function Footer() {
             </span>
 
             <span className="brand-words">
-              <strong>CoolCare</strong>
+              <strong>Daikin</strong>
               <small>AC SERVICE</small>
             </span>
           </Link>
@@ -103,19 +103,19 @@ export default function Footer() {
 
           <p><MapPin size={14} /> New SG Road, Gota, Ahmedabad, Gujarat 382481</p>
 
-          <a href="https://wa.me/916388639424" target="_blank" rel="noopener noreferrer">WhatsApp CoolCare</a>
+          <a href="https://wa.me/916388639424" target="_blank" rel="noopener noreferrer">WhatsApp Daikin</a>
 
           {/* SOCIAL LINKS */}
           <div className="social-links">
-            <a href="/contact" aria-label="Contact CoolCare">
+            <a href="/contact" aria-label="Contact Daikin">
               <FacebookIcon />
             </a>
 
-            <a href="/contact" aria-label="Contact CoolCare">
+            <a href="/contact" aria-label="Contact Daikin">
               <InstagramIcon />
             </a>
 
-            <a href="/contact" aria-label="Contact CoolCare">
+            <a href="/contact" aria-label="Contact Daikin">
               <YoutubeIcon />
             </a>
           </div>
@@ -126,7 +126,7 @@ export default function Footer() {
       <div className="footer-bottom">
         <div className="container">
           <span>
-            © 2026 CoolCare. All Rights Reserved.
+            © 2026 Daikin. All Rights Reserved.
           </span>
 
           <span>Designed for comfort.</span>

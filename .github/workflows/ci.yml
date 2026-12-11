@@ -1,4 +1,4 @@
-name: CoolCare CI
+name: Daikin CI
 
 on:
   pull_request:
@@ -44,5 +44,5 @@ jobs:
       - name: Production build
         run: npm run build
         env:
-          NEXT_PUBLIC_SITE_URL: https://coolcare-zeta.vercel.app
+          NEXT_PUBLIC_SITE_URL: https://Daikin-zeta.vercel.app
           NEXT_PUBLIC_INDEXING_ENABLED: "false"

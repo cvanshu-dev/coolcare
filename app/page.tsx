@@ -10,7 +10,7 @@ import BottomCTA from "@/components/home/BottomCTA";
 export const metadata: Metadata = {
   title: "AC Repair & Service in Ahmedabad",
   description:
-    "Need AC repair in Ahmedabad? CoolCare offers AC installation, repair, cleaning and maintenance. Call or send a WhatsApp enquiry.",
+    "Need AC repair in Ahmedabad? Daikin offers AC installation, repair, cleaning and maintenance. Call or send a WhatsApp enquiry.",
   alternates: { canonical: "/" },
 };
 

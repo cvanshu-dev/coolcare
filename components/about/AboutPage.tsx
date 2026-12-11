@@ -43,11 +43,11 @@ export default function AboutPage() {
 
           <div className="flex flex-col justify-center px-6 py-12 sm:px-10 lg:py-14 lg:pl-[max(40px,calc((100vw-1240px)/2))] lg:pr-10">
             <span className="mb-3 hidden text-xs font-bold uppercase tracking-[2px] text-sky-700">
-              About Daikin
+              About CoolCare
             </span>
 
             <h1 className="mb-3 text-3xl font-extrabold leading-tight tracking-tight text-[#092c59] sm:text-4xl">
-              About Daikin AC Service
+              About CoolCare
             </h1>
 
             <h2 className="mb-5 text-lg font-bold leading-snug text-[#0879ba] sm:text-xl">
@@ -55,7 +55,7 @@ export default function AboutPage() {
             </h2>
 
             <p className="max-w-[590px] text-sm leading-7 text-slate-600 sm:text-[15px]">
-              At Daikin AC Service, we are passionate about keeping your
+              At CoolCare, we are passionate about keeping your
               spaces cool, comfortable and healthy. We specialize in{" "}
               <strong className="text-slate-800">Daikin AC service</strong>{" "}
               and also provide expert service and repair for all major AC
@@ -110,7 +110,7 @@ export default function AboutPage() {
         {/* DAIKIN IMAGE */}
         <div className="relative min-h-[280px] overflow-hidden bg-slate-100 sm:min-h-[365px]">
           <img
-            src="ac-repair.jpg"
+            src="/ac-repair.jpg"
             alt="Air conditioning equipment and technician"
             className="absolute inset-0 h-full w-full object-cover"
           />
@@ -198,7 +198,7 @@ export default function AboutPage() {
                 Reliable Service for Every Brand.
               </h2>
               <p className="mt-1 text-sm text-sky-100">
-                Special Expertise in Daikin.
+                Independent AC service for multiple brands.
               </p>
             </div>
           </div>

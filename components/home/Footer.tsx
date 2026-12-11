@@ -63,12 +63,12 @@ export default function Footer() {
             </span>
 
             <span className="brand-words">
-              <strong>Daikin</strong>
+              <strong>CoolCare</strong>
               <small>AC SERVICE</small>
             </span>
           </Link>
 
-          <p>Cool Solutions for a Better Tomorrow.</p>
+          <p>Independent AC repair and maintenance services in Ahmedabad.</p>
         </div>
 
         {/* QUICK LINKS */}
@@ -102,29 +102,21 @@ export default function Footer() {
             63886 39424
           </a>
 
-          <p>
-            <MapPin size={14} />
-            Divya Prakash Complex 6A,
-            Prahlad Nagar, Ahmedabad,
-            Gujarat 380015
-          </p>
+          <p><MapPin size={14} /> New SG Road, Gota, Ahmedabad, Gujarat 382481</p>
 
-          <a href="mailto:support@Daikinacservice.in">
-            <Mail size={14} />
-            support@Daikinacservice.in
-          </a>
+          <a href="https://wa.me/916388639424" target="_blank" rel="noopener noreferrer">WhatsApp CoolCare</a>
 
           {/* SOCIAL LINKS */}
           <div className="social-links">
-            <a href="#" aria-label="Facebook">
+            <a href="/contact" aria-label="Contact CoolCare">
               <FacebookIcon />
             </a>
 
-            <a href="#" aria-label="Instagram">
+            <a href="/contact" aria-label="Contact CoolCare">
               <InstagramIcon />
             </a>
 
-            <a href="#" aria-label="YouTube">
+            <a href="/contact" aria-label="Contact CoolCare">
               <YoutubeIcon />
             </a>
           </div>
@@ -135,7 +127,7 @@ export default function Footer() {
       <div className="footer-bottom">
         <div className="container">
           <span>
-            © 2026 Daikin AC Service. All Rights Reserved.
+            © 2026 CoolCare. All Rights Reserved.
           </span>
 
           <span>Designed for comfort.</span>

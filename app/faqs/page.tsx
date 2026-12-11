@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
-import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "AC Service FAQs | CoolCare Ahmedabad",

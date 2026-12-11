@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowRight, CheckCircle2, Phone, MessageCircle } from "lucide-react";
+import { BUSINESS, SITE_URL } from "@/lib/site";
 
 type ServiceLandingPageProps = {
   title: string;
@@ -16,8 +17,31 @@ export default function ServiceLandingPage({
   details,
   bookingNote,
 }: ServiceLandingPageProps) {
+  const serviceData = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: title,
+    serviceType: title,
+    description: intro,
+    areaServed: {
+      "@type": "City",
+      name: BUSINESS.city,
+    },
+    provider: {
+      "@type": "HomeAndConstructionBusiness",
+      "@id": `${SITE_URL}/#business`,
+      name: BUSINESS.name,
+      url: SITE_URL,
+      telephone: `+${BUSINESS.phone}`,
+    },
+  };
+
   return (
     <div className="bg-white text-slate-800">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceData).replace(/</g, "\\u003c") }}
+      />
       <section className="bg-gradient-to-r from-white to-sky-50">
         <div className="mx-auto max-w-[1200px] px-5 py-12 sm:px-8 lg:py-16">
           <p className="text-xs font-extrabold uppercase tracking-[2px] text-sky-700">CoolCare · Ahmedabad</p>

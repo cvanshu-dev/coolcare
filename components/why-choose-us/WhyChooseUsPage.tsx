@@ -21,9 +21,9 @@ const reasons = [
   },
   {
     icon: GraduationCap,
-    title: "Trained & Experienced Technicians",
+    title: "Service Enquiries Made Clear",
     description:
-      "Skilled professionals with regular training.",
+      "Share your AC details and location so the service requirement can be understood.",
   },
   {
     icon: ShieldCheck,
@@ -33,15 +33,15 @@ const reasons = [
   },
   {
     icon: Clock,
-    title: "Quick & Reliable Service",
+    title: "Ahmedabad Service Coverage",
     description:
-      "Fast response across Ahmedabad.",
+      "Contact us to confirm availability for your area.",
   },
   {
     icon: CircleDollarSign,
-    title: "Competitive & Transparent Pricing",
+    title: "Pricing Discussed Before Work",
     description:
-      "No hidden charges. Honest pricing.",
+      "Ask for the applicable service charges before confirming work.",
   },
   {
     icon: HeartHandshake,
@@ -89,9 +89,7 @@ export default function WhyChooseUsPage() {
         </h2>
 
         <p className="mx-auto mt-3 max-w-3xl text-xs leading-6 text-slate-600 sm:text-sm">
-          We go beyond just repairing ACs — we build long-term relationships
-          with our customers through trusted service, expert technicians
-          and genuine solutions.
+          We focus on understanding the AC issue, explaining service options and confirming availability before work begins.
         </p>
       </section>
 

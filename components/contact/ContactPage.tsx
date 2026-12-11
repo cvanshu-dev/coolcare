@@ -48,15 +48,15 @@ export default function ContactPage() {
   return (
     <div className="bg-white text-slate-800">
       <section className="bg-gradient-to-r from-white to-sky-50">
-        <div className="mx-auto max-w-[1400px] px-5 pb-7 pt-10 sm:px-8 lg:pt-12">
+        <div className="mx-auto max-w-[1200px] px-5 pb-7 pt-10 sm:px-8 lg:pt-12">
           <h1 className="text-3xl font-extrabold tracking-tight text-[#092c59] sm:text-4xl">Contact CoolCare</h1>
           <p className="mt-2 text-base font-bold text-[#0879ba] sm:text-lg">AC Repair &amp; Service Enquiries in Ahmedabad</p>
-          <p className="mt-2 max-w-2xl text-sm leading-6 text-slate-600">Call or send your service details on WhatsApp. We serve AC service enquiries across Ahmedabad.</p>
+          <p className="mt-2 max-w-2xl text-sm leading-6 text-slate-600">Call or send your service details on WhatsApp. Share your locality or PIN code so service availability can be checked.</p>
         </div>
       </section>
 
-      <section className="mx-auto max-w-[1400px] px-5 py-9 sm:px-8 lg:py-12">
-        <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-[0.85fr_1fr_1.05fr] lg:gap-7">
+      <section className="mx-auto max-w-[1200px] px-5 py-9 sm:px-8 lg:py-12">
+        <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-10">
           <div className="space-y-8">
             <div className="flex items-start gap-4">
               <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-sky-500 to-sky-800 text-white shadow-md"><Phone size={22} /></div>
@@ -64,7 +64,7 @@ export default function ContactPage() {
             </div>
             <div className="flex items-start gap-4">
               <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-sky-500 to-sky-800 text-white shadow-md"><MapPin size={22} /></div>
-              <div><h2 className="text-base font-extrabold text-[#102e55]">Service Base</h2><p className="mt-1 max-w-[260px] text-sm leading-6 text-slate-600">New SG Road, Gota<br />Ahmedabad, Gujarat 382481</p></div>
+              <div><h2 className="text-base font-extrabold text-[#102e55]">Service Area</h2><p className="mt-1 max-w-[260px] text-sm leading-6 text-slate-600">Ahmedabad, Gujarat</p><p className="mt-1 text-xs leading-5 text-slate-500">Share your area or PIN code to check availability. Visits are arranged by confirmation.</p></div>
             </div>
             <div className="rounded-lg border border-sky-100 bg-sky-50 p-4">
               <h2 className="font-bold text-[#102e55]">Prefer WhatsApp?</h2>
@@ -88,17 +88,12 @@ export default function ContactPage() {
               <button type="submit" className="flex h-11 w-full items-center justify-center gap-2 rounded-md bg-[#0876b9] text-sm font-bold text-white shadow-sm transition hover:bg-[#075b9c]"><Send size={16} />Continue to WhatsApp</button>
             </form>
           </div>
-
-          <div className="space-y-3">
-            <div className="flex items-start gap-3 rounded-md border border-slate-200 bg-white p-4 shadow-sm"><MapPin size={20} className="mt-0.5 shrink-0 text-emerald-600" /><div><h2 className="text-sm font-extrabold leading-5 text-[#102e55]">Gota, Ahmedabad</h2><p className="mt-1 text-xs text-slate-500">Service enquiries across Ahmedabad.</p></div></div>
-            <div className="h-[340px] overflow-hidden rounded-md border border-slate-200 bg-slate-100 shadow-sm sm:h-[380px] lg:h-[390px]"><iframe title="CoolCare service base in Gota, Ahmedabad" src="https://www.google.com/maps?q=New+SG+Road,+Gota,+Ahmedabad,+Gujarat+382481&output=embed" width="100%" height="100%" style={{ border: 0 }} loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen /></div>
-          </div>
         </div>
       </section>
 
       <section className="bg-gradient-to-r from-[#075b9c] to-[#087fbd] px-5 py-6 text-white sm:px-8">
         <div className="mx-auto flex max-w-[1200px] flex-col items-center justify-between gap-4 sm:flex-row">
-          <div><h2 className="text-xl font-extrabold">Need AC Service Today?</h2><p className="mt-1 text-sm text-sky-100">Call CoolCare or send a WhatsApp enquiry.</p></div>
+          <div><h2 className="text-xl font-extrabold">Need AC Service?</h2><p className="mt-1 text-sm text-sky-100">Call CoolCare or send a WhatsApp enquiry to check availability in Ahmedabad.</p></div>
           <a href="tel:6388639424" className="inline-flex w-full items-center justify-center gap-2 rounded bg-white px-6 py-3 text-sm font-extrabold text-[#075b9c] shadow-sm transition hover:-translate-y-0.5 hover:bg-sky-50 sm:w-auto">Call CoolCare <ArrowRight size={17} /></a>
         </div>
       </section>

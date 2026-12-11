@@ -12,48 +12,54 @@ import {
 const services = [
   {
     title: "AC Installation",
+    href: "/services/ac-installation",
     description:
-      "Professional installation for all brands with perfect setup and safety checks.",
+      "Discuss installation requirements, equipment details and site conditions before arranging a visit.",
     image:
       "/ac-i.png",
     icon: AirVent,
   },
   {
     title: "AC Repair",
+    href: "/services/ac-repair",
     description:
-      "Quick and reliable repair services for all AC issues. We diagnose and fix everything from cooling problems to electrical faults.",
+      "Describe the symptoms and equipment details so the issue can be assessed and service options discussed.",
     image:
       "https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=700&q=85",
     icon: Wrench,
   },
   {
     title: "AC Cleaning",
+    href: "/services/ac-cleaning",
     description:
-      "Deep cleaning to remove dust, dirt and bacteria for better air quality and cooling performance.",
+      "Enquire about cleaning options based on your air-conditioner type and its current condition.",
     image:
       "https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=700&q=85",
     icon: Sparkles,
   },
   {
     title: "AMC Plans",
+    href: "/services/ac-maintenance",
     description:
-      "Annual Maintenance Contracts for hassle-free performance and longer AC life.",
+      "Ask about available maintenance plans and confirm visit frequency, inclusions and terms.",
     image:
       "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=700&q=85",
     icon: CalendarCheck,
   },
   {
     title: "Gas Filling",
+    href: "/contact",
     description:
-      "Genuine refrigerant gas refilling for optimal cooling and efficiency.",
+      "Refrigerant requirements depend on the AC type and diagnosis. Contact us to discuss an assessment and quote.",
     image:
       "https://images.unsplash.com/photo-1631545806609-2c1d4b2c1c7e?auto=format&fit=crop&w=700&q=85",
     icon: Gauge,
   },
   {
     title: "Spare Parts Replacement",
+    href: "/contact",
     description:
-      "Original and high-quality spare parts for long-lasting performance.",
+      "Discuss replacement options after the equipment and part compatibility have been checked.",
     image:
       "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=700&q=85",
     icon: Settings,
@@ -78,10 +84,9 @@ export default function ServicesPage() {
             </h2>
 
             <p className="max-w-[700px] text-sm leading-6 text-slate-600 sm:text-[15px]">
-              From installation to maintenance, we provide end-to-end air
-              conditioning services for multiple AC brands. Our
-              expert team ensures your AC runs efficiently, keeping you
-              comfortable all year round.
+              Contact CoolCare about AC repair, installation, cleaning and
+              maintenance enquiries in Ahmedabad. Service availability, scope
+              and charges are confirmed for each requirement before work begins.
             </p>
           </div>
 
@@ -146,7 +151,7 @@ export default function ServicesPage() {
                   </p>
 
                   <a
-                    href="/contact"
+                    href={service.href}
                     className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-[#0879ba] transition hover:gap-3 hover:text-[#075b9c]"
                   >
                     Learn More

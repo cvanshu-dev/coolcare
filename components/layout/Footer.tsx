@@ -3,10 +3,16 @@ import { MapPin, Phone, Wind } from "lucide-react";
 
 const quickLinks = [
   ["Home", "/"], ["About Us", "/about"], ["Services", "/services"],
-  ["Why Choose Us", "/why-choose-us"], ["Contact", "/contact"],
+  ["Why Choose Us", "/why-choose-us"], ["FAQs", "/faqs"], ["Contact", "/contact"],
+  ["Privacy Policy", "/privacy-policy"], ["Terms", "/terms"],
 ];
 const serviceLinks = [
-  "AC Installation", "AC Repair", "AC Cleaning", "AMC Plans", "Gas Filling", "Spare Parts Replacement",
+  ["AC Repair", "/services/ac-repair"],
+  ["AC Installation", "/services/ac-installation"],
+  ["AC Cleaning", "/services/ac-cleaning"],
+  ["AC Maintenance", "/services/ac-maintenance"],
+  ["AMC Plans", "/services"],
+  ["Gas Filling", "/services"],
 ];
 
 export default function Footer() {
@@ -26,7 +32,7 @@ export default function Footer() {
         </div>
         <div className="footer-col">
           <h3>Our Services</h3>
-          {serviceLinks.map((label) => <Link href="/services" key={label}>{label}</Link>)}
+          {serviceLinks.map(([label, href]) => <Link href={href} key={label}>{label}</Link>)}
         </div>
         <div className="footer-col footer-contact">
           <h3>Contact Info</h3>

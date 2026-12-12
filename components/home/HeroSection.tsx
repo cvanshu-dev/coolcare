@@ -13,7 +13,7 @@ export default function HeroSection() {
     <section className="grid min-h-[405px] grid-cols-1 grid-rows-[auto_auto] overflow-hidden bg-[#f4f8fb] min-[641px]:grid-cols-[1fr_1.02fr] min-[641px]:grid-rows-1">
       <div className="flex flex-col justify-center self-center px-[22px] py-[38px] min-[641px]:px-7 min-[641px]:py-[58px] min-[641px]:pr-7 min-[901px]:py-[58px] min-[901px]:pl-[max(30px,calc((100vw-1200px)/2))]">
         <h1 className="mb-[10px] mt-[14px] font-[var(--font-poppins)] text-[34px] font-extrabold leading-[1.12] tracking-[-1.3px] text-[#092d58] min-[641px]:text-[36px] min-[901px]:text-[clamp(34px,3.4vw,48px)]">
-          AC Repair &amp; Service in Ahmedabad
+          Daikin AC Repair &amp; Service in Ahmedabad
         </h1>
         <h2 className="mb-3 text-[18px] font-bold text-[#07558d]">Installation, Cleaning &amp; Maintenance</h2>
         <p className="m-0 max-w-[490px] text-[14px] leading-[1.7] text-[#526274]">

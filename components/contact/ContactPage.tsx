@@ -39,7 +39,7 @@ export default function ContactPage() {
     ].join("\n");
 
     window.open(
-      `https://wa.me/916388639424?text=${encodeURIComponent(enquiry)}`,
+      `https://wa.me/917317427056?text=${encodeURIComponent(enquiry)}`,
       "_blank",
       "noopener,noreferrer"
     );
@@ -60,7 +60,7 @@ export default function ContactPage() {
           <div className="space-y-8">
             <div className="flex items-start gap-4">
               <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-sky-500 to-sky-800 text-white shadow-md"><Phone size={22} /></div>
-              <div><h2 className="text-base font-extrabold text-[#102e55]">Call Us</h2><a href="tel:6388639424" className="mt-1 block text-sm font-bold text-slate-700 hover:text-sky-700">63886 39424</a><p className="mt-1 text-xs text-slate-500">Call to confirm current service availability.</p></div>
+              <div><h2 className="text-base font-extrabold text-[#102e55]">Call Us</h2><a href="tel:7317427056" className="mt-1 block text-sm font-bold text-slate-700 hover:text-sky-700">7317427056</a><p className="mt-1 text-xs text-slate-500">Call to confirm current service availability.</p></div>
             </div>
             <div className="flex items-start gap-4">
               <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-sky-500 to-sky-800 text-white shadow-md"><MapPin size={22} /></div>
@@ -69,7 +69,7 @@ export default function ContactPage() {
             <div className="rounded-lg border border-sky-100 bg-sky-50 p-4">
               <h2 className="font-bold text-[#102e55]">Prefer WhatsApp?</h2>
               <p className="mt-1 text-sm text-slate-600">Send your AC issue and location directly.</p>
-              <a href="https://wa.me/916388639424?text=Hello%20Daikin%2C%20I%20need%20AC%20service%20in%20Ahmedabad." target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex rounded-md bg-[#0876b9] px-4 py-2 text-sm font-bold text-white">Chat on WhatsApp</a>
+              <a href="https://wa.me/917317427056?text=Hello%20Daikin%2C%20I%20need%20AC%20service%20in%20Ahmedabad." target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex rounded-md bg-[#0876b9] px-4 py-2 text-sm font-bold text-white">Chat on WhatsApp</a>
             </div>
           </div>
 
@@ -94,7 +94,7 @@ export default function ContactPage() {
       <section className="bg-gradient-to-r from-[#075b9c] to-[#087fbd] px-5 py-6 text-white sm:px-8">
         <div className="mx-auto flex max-w-[1200px] flex-col items-center justify-between gap-4 sm:flex-row">
           <div><h2 className="text-xl font-extrabold">Need AC Service?</h2><p className="mt-1 text-sm text-sky-100">Call Daikin or send a WhatsApp enquiry to check availability in Ahmedabad.</p></div>
-          <a href="tel:6388639424" className="inline-flex w-full items-center justify-center gap-2 rounded bg-white px-6 py-3 text-sm font-extrabold text-[#075b9c] shadow-sm transition hover:-translate-y-0.5 hover:bg-sky-50 sm:w-auto">Call Daikin <ArrowRight size={17} /></a>
+          <a href="tel:7317427056" className="inline-flex w-full items-center justify-center gap-2 rounded bg-white px-6 py-3 text-sm font-extrabold text-[#075b9c] shadow-sm transition hover:-translate-y-0.5 hover:bg-sky-50 sm:w-auto">Call Daikin <ArrowRight size={17} /></a>
         </div>
       </section>
     </div>

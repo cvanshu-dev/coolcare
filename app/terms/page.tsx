@@ -21,6 +21,6 @@ export default function TermsPage() {
     <section><h2 className="text-lg font-bold text-[#102e55]">6. Customer responsibilities</h2><p>Provide accurate contact, location and equipment details. Before a visit, make sure the technician can safely access the equipment and let Daikin know about any relevant site restrictions or safety concerns.</p></section>
     <section><h2 className="text-lg font-bold text-[#102e55]">7. Warranty and cancellation</h2><p>Any workmanship or parts warranty, exclusions, cancellation charges or rescheduling conditions must be confirmed directly with Daikin before work is approved. This website does not promise a specific warranty or cancellation entitlement.</p></section>
     <section><h2 className="text-lg font-bold text-[#102e55]">8. Website use and updates</h2><p>Do not misuse the website, attempt unauthorised access or submit false or abusive enquiries. Website information may be changed or corrected without notice.</p></section>
-    <section><h2 className="text-lg font-bold text-[#102e55]">9. Contact</h2><p>For questions about these terms, contact Daikin at <a className="font-semibold text-sky-700" href="tel:6388639424">63886 39424</a>.</p></section>
+    <section><h2 className="text-lg font-bold text-[#102e55]">9. Contact</h2><p>For questions about these terms, contact Daikin at <a className="font-semibold text-sky-700" href="tel:7317427056">7317427056</a>.</p></section>
   </div></section></main><Footer /></>;
 }

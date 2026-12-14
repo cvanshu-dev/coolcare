@@ -21,6 +21,6 @@ export default function PrivacyPolicyPage() {
     <section><h2 className="text-lg font-bold text-[#102e55]">6. Retention and security</h2><p>Messages sent to Daikin may remain in the communication accounts and devices used to handle enquiries. Do not assume that messages sent through third-party services are deleted when you close this website. Reasonable care should be taken to restrict access to customer communications.</p></section>
     <section><h2 className="text-lg font-bold text-[#102e55]">7. Your choices</h2><p>You may choose not to submit an enquiry. If you want to ask about or correct information you previously sent to Daikin, contact the business using the phone or WhatsApp details on the Contact page. Deletion from third-party platforms may need to be requested from those providers separately.</p></section>
     <section><h2 className="text-lg font-bold text-[#102e55]">8. Changes</h2><p>This policy may be updated when the website&apos;s features or information-handling practices change. The updated version will be published on this page with a revised date.</p></section>
-    <section><h2 className="text-lg font-bold text-[#102e55]">9. Contact</h2><p>For privacy questions, contact Daikin at <a className="font-semibold text-sky-700" href="tel:6388639424">63886 39424</a>.</p></section>
+    <section><h2 className="text-lg font-bold text-[#102e55]">9. Contact</h2><p>For privacy questions, contact Daikin at <a className="font-semibold text-sky-700" href="tel:7317427056">7317427056</a>.</p></section>
   </div></section></main><Footer /></>;
 }

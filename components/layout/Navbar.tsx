@@ -44,8 +44,8 @@ export default function Navbar() {
         </nav>
 
         <div className="flex shrink-0 items-center gap-2">
-          <a href="tel:6388639424" className="inline-flex h-10 items-center justify-center gap-2 rounded-md bg-[#0876b9] px-3 text-xs font-bold text-white transition hover:bg-[#075b9c] sm:h-11 sm:px-4 sm:text-sm">
-            <Phone size={16} /><span className="hidden min-[380px]:inline">63886 39424</span><span className="min-[380px]:hidden">Call</span>
+          <a href="tel:7317427056" className="inline-flex h-10 items-center justify-center gap-2 rounded-md bg-[#0876b9] px-3 text-xs font-bold text-white transition hover:bg-[#075b9c] sm:h-11 sm:px-4 sm:text-sm">
+            <Phone size={16} /><span className="hidden min-[380px]:inline">7317427056</span><span className="min-[380px]:hidden">Call</span>
           </a>
           <button type="button" onClick={() => setMenuOpen((open) => !open)}
             aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
@@ -70,7 +70,7 @@ export default function Navbar() {
           })}
           <div className="mt-3 rounded-md bg-[#f0f7fc] p-3">
             <p className="text-xs text-slate-500">Need AC service in Ahmedabad?</p>
-            <a href="tel:6388639424" className="mt-1 inline-flex items-center gap-2 text-sm font-bold text-[#0876b9]"><Phone size={15} />63886 39424</a>
+            <a href="tel:7317427056" className="mt-1 inline-flex items-center gap-2 text-sm font-bold text-[#0876b9]"><Phone size={15} />7317427056</a>
           </div>
         </nav>
       </div>

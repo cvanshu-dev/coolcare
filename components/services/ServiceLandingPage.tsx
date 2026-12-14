@@ -81,8 +81,8 @@ export default function ServiceLandingPage({
           <h1 className="mt-3 max-w-3xl text-3xl font-extrabold tracking-tight text-[#092c59] sm:text-4xl">{title}</h1>
           <p className="mt-4 max-w-2xl text-sm leading-7 text-slate-600 sm:text-base">{intro}</p>
           <div className="mt-7 flex flex-col gap-3 sm:flex-row">
-            <a href="tel:6388639424" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-[#0876b9] px-5 text-sm font-bold text-white hover:bg-[#075b9c]"><Phone size={17} /> Call 63886 39424</a>
-            <a href="https://wa.me/916388639424" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md border border-sky-200 bg-white px-5 text-sm font-bold text-[#075b9c] hover:bg-sky-50"><MessageCircle size={17} /> WhatsApp Daikin</a>
+            <a href="tel:7317427056" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-[#0876b9] px-5 text-sm font-bold text-white hover:bg-[#075b9c]"><Phone size={17} /> Call 7317427056</a>
+            <a href="https://wa.me/917317427056" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md border border-sky-200 bg-white px-5 text-sm font-bold text-[#075b9c] hover:bg-sky-50"><MessageCircle size={17} /> WhatsApp Daikin</a>
           </div>
         </div>
       </section>

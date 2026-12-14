@@ -96,14 +96,14 @@ export default function Footer() {
         <div className="footer-col footer-contact">
           <h3>Contact Info</h3>
 
-          <a href="tel:6388639424">
+          <a href="tel:7317427056">
             <Phone size={14} />
-            63886 39424
+            7317427056
           </a>
 
           <p><MapPin size={14} /> New SG Road, Gota, Ahmedabad, Gujarat 382481</p>
 
-          <a href="https://wa.me/916388639424" target="_blank" rel="noopener noreferrer">WhatsApp Daikin</a>
+          <a href="https://wa.me/917317427056" target="_blank" rel="noopener noreferrer">WhatsApp Daikin</a>
 
           {/* SOCIAL LINKS */}
           <div className="social-links">

@@ -36,9 +36,9 @@ export default function Footer() {
         </div>
         <div className="footer-col footer-contact">
           <h3>Contact Info</h3>
-          <a href="tel:6388639424"><Phone size={14} /> 63886 39424</a>
+          <a href="tel:7317427056"><Phone size={14} /> 7317427056</a>
           <p>Ahmedabad, Gujarat · Service area</p>
-          <a href="https://wa.me/916388639424" target="_blank" rel="noopener noreferrer">WhatsApp Daikin</a>
+          <a href="https://wa.me/917317427056" target="_blank" rel="noopener noreferrer">WhatsApp Daikin</a>
         </div>
       </div>
       <div className="footer-bottom">

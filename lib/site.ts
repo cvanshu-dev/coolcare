@@ -19,9 +19,9 @@ export const BUSINESS = {
   name: "Daikin AC Repair & Service",
   description:
     "AC repair, installation, cleaning and maintenance services in Ahmedabad.",
-  phone: "6388639424",
-  displayPhone: "63886 39424",
-  whatsappNumber: "916388639424",
+  phone: "7317427056",
+  displayPhone: "7317427056",
+  whatsappNumber: "917317427056",
   city: "Ahmedabad",
   state: "Gujarat",
   address: {

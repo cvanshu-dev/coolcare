@@ -12,7 +12,7 @@ export const metadata: Metadata = createPageMetadata({
 });
 
 const faqs = [
-  { q: "How do I book an AC service with Daikin?", a: "Call 63886 39424 or use the WhatsApp link on this website. Share your AC brand, model, issue and area. Your appointment is not confirmed until Daikin responds and agrees on the details." },
+  { q: "How do I book an AC service with Daikin?", a: "Call 7317427056 or use the WhatsApp link on this website. Share your AC brand, model, issue and area. Your appointment is not confirmed until Daikin responds and agrees on the details." },
   { q: "Which AC services can I enquire about?", a: "The website lists AC repair, installation, cleaning, maintenance, gas filling, AMC enquiries and spare-parts replacement. Contact Daikin to confirm whether your particular requirement can be handled." },
   { q: "Which AC brands do you service?", a: "Daikin provides AC service enquiries in Ahmedabad. Contact the team with your AC brand and model to confirm whether the required service is available." },
   { q: "Which areas do you cover?", a: "Daikin is based around Gota, Ahmedabad and accepts enquiries for service across Ahmedabad. Share your locality or PIN code so availability can be checked." },

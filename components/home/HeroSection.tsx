@@ -28,8 +28,8 @@ export default function HeroSection() {
         </div>
         <div className="flex flex-wrap gap-[10px]">
           <a href="/contact" className="inline-flex min-h-[43px] items-center justify-center gap-[9px] rounded-[5px] bg-[#0876b9] px-[18px] text-[12px] font-bold text-white shadow-[0_5px_14px_#0876b92b] transition duration-200 hover:-translate-y-px hover:bg-[#064d80]">Book a Service<ArrowRight size={16} /></a>
-          <a href="https://wa.me/916388639424?text=Hello%20Daikin%2C%20I%20need%20AC%20service%20in%20Ahmedabad." target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[43px] items-center justify-center gap-[9px] rounded-[5px] border border-[#9abbd1] bg-white px-[18px] text-[12px] font-bold text-[#07558d] transition duration-200 hover:border-[#0876b9] hover:bg-[#f1f8fc]">WhatsApp Us<ArrowRight size={16} /></a>
-          <a href="tel:6388639424" className="inline-flex min-h-[43px] items-center justify-center gap-[9px] rounded-[5px] border border-[#9abbd1] bg-white px-[18px] text-[12px] font-bold text-[#07558d] transition duration-200 hover:border-[#0876b9] hover:bg-[#f1f8fc]"><Phone size={16} />Call: 63886 39424</a>
+          <a href="https://wa.me/917317427056?text=Hello%20Daikin%2C%20I%20need%20AC%20service%20in%20Ahmedabad." target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[43px] items-center justify-center gap-[9px] rounded-[5px] border border-[#9abbd1] bg-white px-[18px] text-[12px] font-bold text-[#07558d] transition duration-200 hover:border-[#0876b9] hover:bg-[#f1f8fc]">WhatsApp Us<ArrowRight size={16} /></a>
+          <a href="tel:7317427056" className="inline-flex min-h-[43px] items-center justify-center gap-[9px] rounded-[5px] border border-[#9abbd1] bg-white px-[18px] text-[12px] font-bold text-[#07558d] transition duration-200 hover:border-[#0876b9] hover:bg-[#f1f8fc]"><Phone size={16} />Call: 7317427056</a>
         </div>
       </div>
       <div className="relative min-h-[270px] overflow-hidden bg-[linear-gradient(135deg,#e5f3fa,#b9dced_55%,#eaf5fa)] min-[641px]:min-h-[405px]">
